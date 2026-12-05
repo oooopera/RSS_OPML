@@ -1,4 +1,4 @@
-RSSHub Route List (Updated: 2026-12-04 01:44)
+RSSHub Route List (Updated: 2026-12-05 08:46)
 
 ============================================================
 
@@ -1151,57 +1151,57 @@ RSSHub Route List (Updated: 2026-12-04 01:44)
 004. TVer - Series
 005. ABC News (Australian Broadcasting Corporation) - Channel & Topic
 006. 半月谈 - 栏目
-007. 北极星电力网 - 风电
-008. 北极星电力网 - 环保要闻
-009. 北极星电力网 - 光伏
-010. Caixin Global - Latest News
-011. Canadian Broadcasting Corporation - News
-012. 中国经济网 - 地方经济
-013. Council on Foreign Relations - News
-014. 中国环球电视网 - 播客
-015. 中国日报网 - 英语点津
-016. 中時新聞網 - 分類
-017. CNBC - Full article RSS
-018. DealStreetAsia - Home
-019. DealStreetAsia - Section
-020. Ekantipur / कान्तिपुर (Nepal) - Full Article RSS
-021. ESPN - News
-022. Foreign Affairs - RSS
-023. Financial Times - myFT personal RSS
-024. GQ - News
-025. 广州日报 - 客户端
-026. 湖南日报 - 电子刊物
-027. 中国新闻周刊 - 栏目
-028. 新华每日电讯 - 今日
-029. MSN - News
-030. New Yorker - Articles
-031. NHK - WORLD-JAPAN - Top Stories
-032. NHK - News Web Easy
-033. NPR (National Public Radio) - News
-034. 新唐人电视台 - 频道
-035. 东网 - Money18
-036. 求是网 - 分类
-037. 求是网 - 在线读刊
-038. Reuters - Category/Topic/Author
-039. Radio Free Asia (RFA) 自由亚洲电台 - News
-040. Sankei Shimbun 産経新聞 - News
-041. Solidot - 最新消息
-042. 希望之声 - 频道
-043. Sputnik News 俄罗斯卫星通讯社 - Category
-044. 中国科技网 - 科技日报
-045. Russian News Agency TASS - News
-046. The Atlantic - News
-047. The Hindu - Topic
-048. 台視新聞網 - 分类
-049. The Washington Post - App
-050. WIRED - Tags
-051. The Wall Street Journal (WSJ) 华尔街日报 - News
-052. The Australian Financial Review - Latest
-053. AP News - Topics
-054. BBC - Topics - 中文
-055. BBC - Topics
-056. 新京报 - 分类
-057. 新京报 - 分类
+007. Caixin Global - Latest News
+008. Canadian Broadcasting Corporation - News
+009. 中国经济网 - 地方经济
+010. Council on Foreign Relations - News
+011. 中国环球电视网 - 播客
+012. 中国日报网 - 英语点津
+013. 中時新聞網 - 分類
+014. CNBC - Full article RSS
+015. DealStreetAsia - Home
+016. DealStreetAsia - Section
+017. Ekantipur / कान्तिपुर (Nepal) - Full Article RSS
+018. ESPN - News
+019. Foreign Affairs - RSS
+020. Financial Times - myFT personal RSS
+021. GQ - News
+022. 广州日报 - 客户端
+023. 湖南日报 - 电子刊物
+024. 中国新闻周刊 - 栏目
+025. 新华每日电讯 - 今日
+026. MSN - News
+027. New Yorker - Articles
+028. NHK - WORLD-JAPAN - Top Stories
+029. NHK - News Web Easy
+030. NPR (National Public Radio) - News
+031. 新唐人电视台 - 频道
+032. 东网 - Money18
+033. 求是网 - 分类
+034. 求是网 - 在线读刊
+035. Reuters - Category/Topic/Author
+036. Radio Free Asia (RFA) 自由亚洲电台 - News
+037. Sankei Shimbun 産経新聞 - News
+038. Solidot - 最新消息
+039. 希望之声 - 频道
+040. Sputnik News 俄罗斯卫星通讯社 - Category
+041. 中国科技网 - 科技日报
+042. Russian News Agency TASS - News
+043. The Atlantic - News
+044. The Hindu - Topic
+045. 台視新聞網 - 分类
+046. The Washington Post - App
+047. WIRED - Tags
+048. The Wall Street Journal (WSJ) 华尔街日报 - News
+049. The Australian Financial Review - Latest
+050. AP News - Topics
+051. BBC - Topics - 中文
+052. BBC - Topics
+053. 新京报 - 分类
+054. 新京报 - 分类
+055. 北极星电力网 - 风电
+056. 北极星电力网 - 环保要闻
+057. 北极星电力网 - 光伏
 058. 中央通讯社 - 分类 (网页爬虫方法)
 059. 中央通讯社 - 分类
 060. 天下雜誌 - 主頻道

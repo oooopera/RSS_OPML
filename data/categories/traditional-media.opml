@@ -11,9 +11,6 @@
       <outline type="rss" text="TVer - Series" title="TVer - Series" xmlUrl="https://rsshub.gamepp.cf/tver/series/srx2o7o3c8" />
       <outline type="rss" text="ABC News (Australian Broadcasting Corporation) - Channel &amp; Topic" title="ABC News (Australian Broadcasting Corporation) - Channel &amp; Topic" xmlUrl="https://rsshub.gamepp.cf/abc/wa" />
       <outline type="rss" text="半月谈 - 栏目" title="半月谈 - 栏目" xmlUrl="https://rsshub.gamepp.cf/banyuetan/jinritan" />
-      <outline type="rss" text="北极星电力网 - 风电" title="北极星电力网 - 风电" xmlUrl="https://rsshub.gamepp.cf/bjx/fd/yw" />
-      <outline type="rss" text="北极星电力网 - 环保要闻" title="北极星电力网 - 环保要闻" xmlUrl="https://rsshub.gamepp.cf/bjx/huanbao" />
-      <outline type="rss" text="北极星电力网 - 光伏" title="北极星电力网 - 光伏" xmlUrl="https://rsshub.gamepp.cf/bjx/gf/sc" />
       <outline type="rss" text="Caixin Global - Latest News" title="Caixin Global - Latest News" xmlUrl="https://rsshub.gamepp.cf/caixinglobal/latest" />
       <outline type="rss" text="Canadian Broadcasting Corporation - News" title="Canadian Broadcasting Corporation - News" xmlUrl="https://rsshub.gamepp.cf/cbc/topics" />
       <outline type="rss" text="中国经济网 - 地方经济" title="中国经济网 - 地方经济" xmlUrl="https://rsshub.gamepp.cf/ce/district" />
@@ -62,6 +59,9 @@
       <outline type="rss" text="BBC - Topics" title="BBC - Topics" xmlUrl="https://rsshub.gamepp.cf/bbc/topics/c77jz3md4rwt" />
       <outline type="rss" text="新京报 - 分类" title="新京报 - 分类" xmlUrl="https://rsshub.gamepp.cf/bjnews/cat/depth" />
       <outline type="rss" text="新京报 - 分类" title="新京报 - 分类" xmlUrl="https://rsshub.gamepp.cf/bjnews/column/204" />
+      <outline type="rss" text="北极星电力网 - 风电" title="北极星电力网 - 风电" xmlUrl="https://rsshub.gamepp.cf/bjx/fd/yw" />
+      <outline type="rss" text="北极星电力网 - 环保要闻" title="北极星电力网 - 环保要闻" xmlUrl="https://rsshub.gamepp.cf/bjx/huanbao" />
+      <outline type="rss" text="北极星电力网 - 光伏" title="北极星电力网 - 光伏" xmlUrl="https://rsshub.gamepp.cf/bjx/gf/sc" />
       <outline type="rss" text="中央通讯社 - 分类 (网页爬虫方法)" title="中央通讯社 - 分类 (网页爬虫方法)" xmlUrl="https://rsshub.gamepp.cf/cna/web/aall" />
       <outline type="rss" text="中央通讯社 - 分类" title="中央通讯社 - 分类" xmlUrl="https://rsshub.gamepp.cf/cna/aall" />
       <outline type="rss" text="天下雜誌 - 主頻道" title="天下雜誌 - 主頻道" xmlUrl="https://rsshub.gamepp.cf/cw/master/8" />
