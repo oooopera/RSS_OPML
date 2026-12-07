@@ -1,4 +1,4 @@
-RSSHub Route List (Updated: 2026-12-06 08:31)
+RSSHub Route List (Updated: 2026-12-07 09:26)
 
 ============================================================
 
@@ -990,73 +990,73 @@ RSSHub Route List (Updated: 2026-12-06 08:31)
 010. 风之动漫 - 在线漫画
 011. iwara - User
 012. iwara - User Subscriptions
-013. Skebetter - Illust
-014. Skebetter - Hot
-015. Skebetter - Manga
-016. VCB-Studio - 分类文章
-017. 再漫画 - 漫画更新
-018. 再漫画 - 最近更新
-019. MangaDex - MDList Feed
-020. 幻之羁绊动漫网 - 资讯
-021. AcFun - 番剧
-022. AcFun - 文章
-023. AcFun - 用户投稿
-024. AGE 动漫 - 番剧详情
-025. AGE 动漫 - 最近更新
-026. 巴卡漫画 - 漫画更新
-027. 包子漫画 - 订阅漫画
-028. COLAMANGA - Manga
-029. コラボカフェ - 全部文章
-030. Comicat - 搜索关键词
-031. 拷贝漫画 - 漫画更新
-032. 动漫之家 - 新闻站
-033. Doraemon Channel - Article
-034. Dorohedoro - News
-035. Eventernote - 声优活动及演唱会
-036. 漫小肆韓漫 - 漫画更新
-037. Gogoanimehd - Recent Releases
-038. Hanime1 - 每月新番
-039. Hanime1 - 搜索结果
-040. アイドルマスター THE IDOLM@STER - ニュース News
-041. 来漫画 - 漫画列表
-042. Love Live! Official Website - News
-043. 円谷ステーション - ニュース
-044. 看漫画 - 漫画更新
-045. NTR BLOG（寝取られブログ） - Articles
-046. 俺の 3D エロ動画 (oreno3d) - Author Search
-047. pixivision - Category
-048. QooApp - News
-049. Rawkuma - Manga
-050. とらのあな - Category
-051. X 漫画 - 最新动态
-052. 月幕 Galgame - 文章
-053. 月幕 Galgame - 本月新作
-054. 禁漫天堂 - 文庫
-055. 禁漫天堂 - 专辑
-056. 禁漫天堂 - 成人 A 漫
-057. 禁漫天堂 - 搜索
-058. Bangumi 番组计划 - 放送列表
-059. Bangumi 番组计划 - 小组话题
-060. Bangumi 番组计划 - 成员关注榜
-061. Bangumi 番组计划 - 现实人物的新作品
-062. Bangumi 番组计划 - 用户日志
-063. Bangumi 番组计划 - 条目的通用路由格式
-064. DLsite - Discounted Works
-065. DLsite - Ci-en Creators' Article
-066. DLsite - Current Release
-067. 巴哈姆特電玩資訊站 - 動畫瘋 - 動畫
-068. 巴哈姆特電玩資訊站 - 動畫瘋 - 最後更新
-069. 巴哈姆特電玩資訊站 - GNN 新聞
-070. 巴哈姆特電玩資訊站 - 本板推薦
-071. Hpoi 手办维基 - 热门推荐
-072. Hpoi 手办维基 - 情报
-073. Hpoi 手办维基 - 用户动态
-074. Hpoi 手办维基 - 所有周边
-075. Hpoi 手办维基 - 角色周边
-076. Hpoi 手办维基 - 作品周边
-077. Kemono - Posts
-078. nhentai - Filter
-079. nhentai - Advanced Search
+013. nhentai - Filter
+014. nhentai - Advanced Search
+015. Skebetter - Illust
+016. Skebetter - Hot
+017. Skebetter - Manga
+018. VCB-Studio - 分类文章
+019. 再漫画 - 漫画更新
+020. 再漫画 - 最近更新
+021. MangaDex - MDList Feed
+022. 幻之羁绊动漫网 - 资讯
+023. AcFun - 番剧
+024. AcFun - 文章
+025. AcFun - 用户投稿
+026. AGE 动漫 - 番剧详情
+027. AGE 动漫 - 最近更新
+028. 巴卡漫画 - 漫画更新
+029. 包子漫画 - 订阅漫画
+030. COLAMANGA - Manga
+031. コラボカフェ - 全部文章
+032. Comicat - 搜索关键词
+033. 拷贝漫画 - 漫画更新
+034. 动漫之家 - 新闻站
+035. Doraemon Channel - Article
+036. Dorohedoro - News
+037. Eventernote - 声优活动及演唱会
+038. 漫小肆韓漫 - 漫画更新
+039. Gogoanimehd - Recent Releases
+040. Hanime1 - 每月新番
+041. Hanime1 - 搜索结果
+042. アイドルマスター THE IDOLM@STER - ニュース News
+043. 来漫画 - 漫画列表
+044. Love Live! Official Website - News
+045. 円谷ステーション - ニュース
+046. 看漫画 - 漫画更新
+047. NTR BLOG（寝取られブログ） - Articles
+048. 俺の 3D エロ動画 (oreno3d) - Author Search
+049. pixivision - Category
+050. QooApp - News
+051. Rawkuma - Manga
+052. とらのあな - Category
+053. X 漫画 - 最新动态
+054. 月幕 Galgame - 文章
+055. 月幕 Galgame - 本月新作
+056. 禁漫天堂 - 文庫
+057. 禁漫天堂 - 专辑
+058. 禁漫天堂 - 成人 A 漫
+059. 禁漫天堂 - 搜索
+060. Bangumi 番组计划 - 放送列表
+061. Bangumi 番组计划 - 小组话题
+062. Bangumi 番组计划 - 成员关注榜
+063. Bangumi 番组计划 - 现实人物的新作品
+064. Bangumi 番组计划 - 用户日志
+065. Bangumi 番组计划 - 条目的通用路由格式
+066. DLsite - Discounted Works
+067. DLsite - Ci-en Creators' Article
+068. DLsite - Current Release
+069. 巴哈姆特電玩資訊站 - 動畫瘋 - 動畫
+070. 巴哈姆特電玩資訊站 - 動畫瘋 - 最後更新
+071. 巴哈姆特電玩資訊站 - GNN 新聞
+072. 巴哈姆特電玩資訊站 - 本板推薦
+073. Hpoi 手办维基 - 热门推荐
+074. Hpoi 手办维基 - 情报
+075. Hpoi 手办维基 - 用户动态
+076. Hpoi 手办维基 - 所有周边
+077. Hpoi 手办维基 - 角色周边
+078. Hpoi 手办维基 - 作品周边
+079. Kemono - Posts
 080. 腾讯网 - 排行榜
 
 

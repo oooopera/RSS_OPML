@@ -17,6 +17,8 @@
       <outline type="rss" text="风之动漫 - 在线漫画" title="风之动漫 - 在线漫画" xmlUrl="https://rsshub.gamepp.cf/fffdm/manhua/93" />
       <outline type="rss" text="iwara - User" title="iwara - User" xmlUrl="https://rsshub.gamepp.cf/iwara/users/kelpie/video" />
       <outline type="rss" text="iwara - User Subscriptions" title="iwara - User Subscriptions" xmlUrl="https://rsshub.gamepp.cf/iwara/subscriptions" />
+      <outline type="rss" text="nhentai - Filter" title="nhentai - Filter" xmlUrl="https://rsshub.gamepp.cf/nhentai/index/language/chinese" />
+      <outline type="rss" text="nhentai - Advanced Search" title="nhentai - Advanced Search" xmlUrl="https://rsshub.gamepp.cf/nhentai/search/language%253Ajapanese%2B-scat%2B-yaoi%2B-guro%2B-%22mosaic%2Bcensorship%22" />
       <outline type="rss" text="Skebetter - Illust" title="Skebetter - Illust" xmlUrl="https://rsshub.gamepp.cf/skebetter/illust/hot" />
       <outline type="rss" text="Skebetter - Hot" title="Skebetter - Hot" xmlUrl="https://rsshub.gamepp.cf/skebetter/hot" />
       <outline type="rss" text="Skebetter - Manga" title="Skebetter - Manga" xmlUrl="https://rsshub.gamepp.cf/skebetter/manga/1" />
@@ -82,8 +84,6 @@
       <outline type="rss" text="Hpoi 手办维基 - 角色周边" title="Hpoi 手办维基 - 角色周边" xmlUrl="https://rsshub.gamepp.cf/hpoi/items/character/1035374" />
       <outline type="rss" text="Hpoi 手办维基 - 作品周边" title="Hpoi 手办维基 - 作品周边" xmlUrl="https://rsshub.gamepp.cf/hpoi/items/work/4117491" />
       <outline type="rss" text="Kemono - Posts" title="Kemono - Posts" xmlUrl="https://rsshub.gamepp.cf/kemono" />
-      <outline type="rss" text="nhentai - Filter" title="nhentai - Filter" xmlUrl="https://rsshub.gamepp.cf/nhentai/index/language/chinese" />
-      <outline type="rss" text="nhentai - Advanced Search" title="nhentai - Advanced Search" xmlUrl="https://rsshub.gamepp.cf/nhentai/search/language%253Ajapanese%2B-scat%2B-yaoi%2B-guro%2B-%22mosaic%2Bcensorship%22" />
       <outline type="rss" text="腾讯网 - 排行榜" title="腾讯网 - 排行榜" xmlUrl="https://rsshub.gamepp.cf/qq/ac/rank" />
     </outline>
   </body>
