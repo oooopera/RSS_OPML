@@ -1,4 +1,4 @@
-RSSHub Route List (Updated: 2026-12-11 16:03)
+RSSHub Route List (Updated: 2026-12-12 15:20)
 
 ============================================================
 
@@ -417,7 +417,7 @@ RSSHub Route List (Updated: 2026-12-11 16:03)
 150. 同济大学 - 经济与管理学院通知
 
 
-📁 Category: 编程 (programming.opml) - Count: 133
+📁 Category: 编程 (programming.opml) - Count: 132
 ----------------------------------------
 001. bestblogs.dev - 文章列表
 002. bestblogs.dev - 精选推送
@@ -455,103 +455,102 @@ RSSHub Route List (Updated: 2026-12-11 16:03)
 034. 北京智源人工智能研究院 - 智源社区 - 活动
 035. 北京智源人工智能研究院 - 智源社区
 036. Best of JS - Monthly Rankings
-037. 技术头条 - 最新文章
-038. Bugzilla - bugs
-039. Claude - Blog
-040. CNCF - Category
-041. Cockroach Labs - Blogs
-042. Codeforces - Latest contests
-043. Codeforces - Recent actions
-044. cognition - Blog
-045. Cybercrime Magazine - News
-046. dbaplus社群 - 最新文章
-047. DeepLearning.AI - The Batch
-048. DEV Community - Trending Guides
-049. DEV Community - Top Posts
-050. Devtrium - Official Blogs
-051. 电子发烧友 - 文章
-052. Engineering.fyi - Tag
-053. gihyo.jp - Series
-054. Gitstar Ranking - Ranking
-055. HelloGitHub - 文章
-056. HelloGitHub - 榜单报告
-057. HelloGitHub - 开源项目
-058. HelloGitHub - 月刊
-059. HITCON - 漏洞
-060. Huggingface - Community Articles
-061. Huggingface - 中文博客
-062. Huggingface - 英文博客
-063. Huggingface - Daily Papers
-064. Huggingface - Group Models
-065. InfoQ 中文 - Presentations
-066. Kiro - Blog
-067. Kong API 网关平台 - 博客最新文章
-068. LanceDB - Blog
-069. 登链社区 - 文章
-070. LeetCode - Articles
-071. 连享会 - 精彩资讯
-072. 美团 - 技术团队博客
-073. Meta - AI Blog
-074. 墨天轮 - 合辑
-075. ModelScope 魔搭社区 - 研习社
-076. ModelScope 魔搭社区 - 数据集
-077. ModelScope 魔搭社区 - 模型库
-078. ModelScope 魔搭社区 - 创空间
-079. ModelScope 魔搭社区 - DevPress 官方社区
-080. MySQL - Release Notes
-081. Node.js - News
-082. NOSEC 安全讯息平台 - Posts
-083. Ollama - Blog
-084. Ollama - Models
-085. 开源中国 - 资讯
-086. 开源中国 - 活动
-087. oshwhub 立创开源硬件平台 - 开源广场
-088. Quicker - 讨论区
-089. Quicker - 动作分享
-090. Raspberry Pi - Official Magazine
-091. Reactiflux - Transcripts
-092. Rock the JVM - Article
-093. Rust 语言中文社区 - 招聘
-094. Rust 语言中文社区 - 新闻/聚合
-095. 安全内参 - 作者
-096. 安全内参 - 分类
-097. SegmentFault - 博客
-098. SegmentFault - 频道
-099. Smashing Magazine - Category
-100. 淘宝网 - 数据库内核月报
-101. ThoughtWorks - Inside Blog
-102. TiDB 社区 - 专栏分类
-103. Transformer Circuits - Articles
-104. Visual Studio - Code Blog
-105. Warp - Blog
-106. 微信小程序 - 公众平台系统公告栏目
-107. Windsurf - Blog
-108. Windsurf - Changelog
-109. Zed - Blog
-110. CSS-Tricks - Articles
-111. CSS-Tricks - CSS Guides
-112. CSS-Tricks - Popular this month
-113. Josh W Comeau - Articles and Tutorials
-114. Josh W Comeau - Popular Content
-115. 掘金 - 小册
-116. 掘金 - AI 编程
-117. 掘金 - 分类
-118. 掘金 - 单个收藏夹
-119. 掘金 - 收藏集
-120. 掘金 - 专栏
-121. 掘金 - 沸点
-122. 掘金 - 标签
-123. 掘金 - 热门
-124. 洛谷 - 比赛列表
-125. OpenAI - Cookbook
-126. OpenAI - News
-127. OpenAI - Research
-128. Go 语言中文网 - 板块
-129. Go 语言中文网 - 招聘
-130. Go 语言中文网 - 周刊
-131. TailwindCSS - Blog
-132. web.dev - Articles
-133. web.dev - Blog
+037. Bugzilla - bugs
+038. Claude - Blog
+039. CNCF - Category
+040. Cockroach Labs - Blogs
+041. Codeforces - Latest contests
+042. Codeforces - Recent actions
+043. cognition - Blog
+044. Cybercrime Magazine - News
+045. dbaplus社群 - 最新文章
+046. DeepLearning.AI - The Batch
+047. DEV Community - Trending Guides
+048. DEV Community - Top Posts
+049. Devtrium - Official Blogs
+050. 电子发烧友 - 文章
+051. Engineering.fyi - Tag
+052. gihyo.jp - Series
+053. Gitstar Ranking - Ranking
+054. HelloGitHub - 文章
+055. HelloGitHub - 榜单报告
+056. HelloGitHub - 开源项目
+057. HelloGitHub - 月刊
+058. HITCON - 漏洞
+059. Huggingface - Community Articles
+060. Huggingface - 中文博客
+061. Huggingface - 英文博客
+062. Huggingface - Daily Papers
+063. Huggingface - Group Models
+064. InfoQ 中文 - Presentations
+065. Kiro - Blog
+066. Kong API 网关平台 - 博客最新文章
+067. LanceDB - Blog
+068. 登链社区 - 文章
+069. LeetCode - Articles
+070. 连享会 - 精彩资讯
+071. 美团 - 技术团队博客
+072. Meta - AI Blog
+073. 墨天轮 - 合辑
+074. ModelScope 魔搭社区 - 研习社
+075. ModelScope 魔搭社区 - 数据集
+076. ModelScope 魔搭社区 - 模型库
+077. ModelScope 魔搭社区 - 创空间
+078. ModelScope 魔搭社区 - DevPress 官方社区
+079. MySQL - Release Notes
+080. Node.js - News
+081. NOSEC 安全讯息平台 - Posts
+082. Ollama - Blog
+083. Ollama - Models
+084. 开源中国 - 资讯
+085. 开源中国 - 活动
+086. oshwhub 立创开源硬件平台 - 开源广场
+087. Quicker - 讨论区
+088. Quicker - 动作分享
+089. Raspberry Pi - Official Magazine
+090. Reactiflux - Transcripts
+091. Rock the JVM - Article
+092. Rust 语言中文社区 - 招聘
+093. Rust 语言中文社区 - 新闻/聚合
+094. 安全内参 - 作者
+095. 安全内参 - 分类
+096. SegmentFault - 博客
+097. SegmentFault - 频道
+098. Smashing Magazine - Category
+099. 淘宝网 - 数据库内核月报
+100. ThoughtWorks - Inside Blog
+101. TiDB 社区 - 专栏分类
+102. Transformer Circuits - Articles
+103. Visual Studio - Code Blog
+104. Warp - Blog
+105. 微信小程序 - 公众平台系统公告栏目
+106. Windsurf - Blog
+107. Windsurf - Changelog
+108. Zed - Blog
+109. CSS-Tricks - Articles
+110. CSS-Tricks - CSS Guides
+111. CSS-Tricks - Popular this month
+112. Josh W Comeau - Articles and Tutorials
+113. Josh W Comeau - Popular Content
+114. 掘金 - 小册
+115. 掘金 - AI 编程
+116. 掘金 - 分类
+117. 掘金 - 单个收藏夹
+118. 掘金 - 收藏集
+119. 掘金 - 专栏
+120. 掘金 - 沸点
+121. 掘金 - 标签
+122. 掘金 - 热门
+123. 洛谷 - 比赛列表
+124. OpenAI - Cookbook
+125. OpenAI - News
+126. OpenAI - Research
+127. Go 语言中文网 - 板块
+128. Go 语言中文网 - 招聘
+129. Go 语言中文网 - 周刊
+130. TailwindCSS - Blog
+131. web.dev - Articles
+132. web.dev - Blog
 
 
 📁 Category: 社交媒体 (social-media.opml) - Count: 113
@@ -1358,64 +1357,6 @@ RSSHub Route List (Updated: 2026-12-11 16:03)
 057. 腾讯网 - 腾讯频道
 
 
-📁 Category: 图片 (picture.opml) - Count: 54
-----------------------------------------
-001. yande.re - Popular Recent Posts
-002. Konachan.com Anime Wallpapers - Popular Recent Posts
-003. Konachan.com Anime Wallpapers - Popular Recent Posts
-004. EVERIA.CLUB - Latest
-005. EVERIA.CLUB - Search
-006. EVERIA.CLUB - Images with category
-007. EVERIA.CLUB - Images with tag
-008. Fantia - Search
-009. Fantia - User Posts
-010. Gelbooru - 标签查询
-011. Pinterest - User
-012. Pixabay - Search
-013. 500px 摄影社区 - 部落影集
-014. 8KCosplay - 最新
-015. 8KCosplay - 标签
-016. Skeb - Creator Works
-017. Voronoi - Editor's Pick Posts
-018. Voronoi - Home Posts
-019. Voronoi - Latest Posts
-020. Voronoi - Popular Posts
-021. Voronoi - Search Keyword Posts
-022. 1x.com - Gallery
-023. BaoBua - Category
-024. BaoBua - Latest
-025. BaoBua - Search
-026. 北京天文馆 - 每日一图
-027. Booru - MMDArchive 标签查询
-028. CosplayTele - Category
-029. CosplayTele - Latest
-030. CosplayTele - Popular
-031. CosplayTele - Tag
-032. 极品性感美女 - 搜索
-033. 极品性感美女 - 分类
-034. 极品性感美女 - 本周热门
-035. kpopping - Pics
-036. Magnum Photos - Magazine
-037. National Geographic - Daily Photo
-038. wallhaven - Search
-039. 4KHD - Category
-040. 4KHD - Latest
-041. 4KUP - Popular
-042. 4KUP - Category
-043. 4KUP - Latest
-044. 4KUP - Tag
-045. 喷嚏 - 主题
-046. 喷嚏 - 图卦
-047. E-Hentai - Search
-048. E-Hentai - Tag
-049. MissKON - Top k days
-050. MissKON - Posts
-051. MissKON - Tag
-052. NASA - Cheng Kung University Mirror
-053. NASA - Astronomy Picture of the Day
-054. Google - Update
-
-
 📁 Category: 其他 (other.opml) - Count: 51
 ----------------------------------------
 001. 盯梢 - 频道
@@ -1469,6 +1410,61 @@ RSSHub Route List (Updated: 2026-12-11 16:03)
 049. 紳士漫畫 - 標籤更新
 050. Google - Alerts
 051. Google - Search
+
+
+📁 Category: 图片 (picture.opml) - Count: 51
+----------------------------------------
+001. yande.re - Popular Recent Posts
+002. Konachan.com Anime Wallpapers - Popular Recent Posts
+003. Konachan.com Anime Wallpapers - Popular Recent Posts
+004. EVERIA.CLUB - Latest
+005. EVERIA.CLUB - Search
+006. EVERIA.CLUB - Images with category
+007. EVERIA.CLUB - Images with tag
+008. Fantia - Search
+009. Fantia - User Posts
+010. Gelbooru - 标签查询
+011. Pinterest - User
+012. Pixabay - Search
+013. 500px 摄影社区 - 部落影集
+014. 8KCosplay - 最新
+015. 8KCosplay - 标签
+016. Skeb - Creator Works
+017. Voronoi - Editor's Pick Posts
+018. Voronoi - Home Posts
+019. Voronoi - Latest Posts
+020. Voronoi - Popular Posts
+021. Voronoi - Search Keyword Posts
+022. 1x.com - Gallery
+023. 北京天文馆 - 每日一图
+024. Booru - MMDArchive 标签查询
+025. CosplayTele - Category
+026. CosplayTele - Latest
+027. CosplayTele - Popular
+028. CosplayTele - Tag
+029. 极品性感美女 - 搜索
+030. 极品性感美女 - 分类
+031. 极品性感美女 - 本周热门
+032. kpopping - Pics
+033. Magnum Photos - Magazine
+034. National Geographic - Daily Photo
+035. wallhaven - Search
+036. 4KHD - Category
+037. 4KHD - Latest
+038. 4KUP - Popular
+039. 4KUP - Category
+040. 4KUP - Latest
+041. 4KUP - Tag
+042. 喷嚏 - 主题
+043. 喷嚏 - 图卦
+044. E-Hentai - Search
+045. E-Hentai - Tag
+046. MissKON - Top k days
+047. MissKON - Posts
+048. MissKON - Tag
+049. NASA - Cheng Kung University Mirror
+050. NASA - Astronomy Picture of the Day
+051. Google - Update
 
 
 📁 Category: Journal (journal.opml) - Count: 45
