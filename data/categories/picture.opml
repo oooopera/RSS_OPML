@@ -27,6 +27,9 @@
       <outline type="rss" text="Voronoi - Popular Posts" title="Voronoi - Popular Posts" xmlUrl="https://rsshub.gamepp.cf/voronoiapp/popular/most-popular/MONTH" />
       <outline type="rss" text="Voronoi - Search Keyword Posts" title="Voronoi - Search Keyword Posts" xmlUrl="https://rsshub.gamepp.cf/voronoiapp/search/china" />
       <outline type="rss" text="1x.com - Gallery" title="1x.com - Gallery" xmlUrl="https://rsshub.gamepp.cf/1x/latest/awarded" />
+      <outline type="rss" text="BaoBua - Category" title="BaoBua - Category" xmlUrl="https://rsshub.gamepp.cf/baobua/category/network" />
+      <outline type="rss" text="BaoBua - Latest" title="BaoBua - Latest" xmlUrl="https://rsshub.gamepp.cf/baobua" />
+      <outline type="rss" text="BaoBua - Search" title="BaoBua - Search" xmlUrl="https://rsshub.gamepp.cf/baobua/search/cos" />
       <outline type="rss" text="北京天文馆 - 每日一图" title="北京天文馆 - 每日一图" xmlUrl="https://rsshub.gamepp.cf/bjp/apod" />
       <outline type="rss" text="Booru - MMDArchive 标签查询" title="Booru - MMDArchive 标签查询" xmlUrl="https://rsshub.gamepp.cf/booru/mmda/tags/full_body%2520blue_eyes" />
       <outline type="rss" text="CosplayTele - Category" title="CosplayTele - Category" xmlUrl="https://rsshub.gamepp.cf/cosplaytele/category/cosplay" />

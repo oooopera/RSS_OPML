@@ -1,4 +1,4 @@
-RSSHub Route List (Updated: 2026-12-12 15:20)
+RSSHub Route List (Updated: 2026-12-13 14:07)
 
 ============================================================
 
@@ -1357,6 +1357,64 @@ RSSHub Route List (Updated: 2026-12-12 15:20)
 057. 腾讯网 - 腾讯频道
 
 
+📁 Category: 图片 (picture.opml) - Count: 54
+----------------------------------------
+001. yande.re - Popular Recent Posts
+002. Konachan.com Anime Wallpapers - Popular Recent Posts
+003. Konachan.com Anime Wallpapers - Popular Recent Posts
+004. EVERIA.CLUB - Latest
+005. EVERIA.CLUB - Search
+006. EVERIA.CLUB - Images with category
+007. EVERIA.CLUB - Images with tag
+008. Fantia - Search
+009. Fantia - User Posts
+010. Gelbooru - 标签查询
+011. Pinterest - User
+012. Pixabay - Search
+013. 500px 摄影社区 - 部落影集
+014. 8KCosplay - 最新
+015. 8KCosplay - 标签
+016. Skeb - Creator Works
+017. Voronoi - Editor's Pick Posts
+018. Voronoi - Home Posts
+019. Voronoi - Latest Posts
+020. Voronoi - Popular Posts
+021. Voronoi - Search Keyword Posts
+022. 1x.com - Gallery
+023. BaoBua - Category
+024. BaoBua - Latest
+025. BaoBua - Search
+026. 北京天文馆 - 每日一图
+027. Booru - MMDArchive 标签查询
+028. CosplayTele - Category
+029. CosplayTele - Latest
+030. CosplayTele - Popular
+031. CosplayTele - Tag
+032. 极品性感美女 - 搜索
+033. 极品性感美女 - 分类
+034. 极品性感美女 - 本周热门
+035. kpopping - Pics
+036. Magnum Photos - Magazine
+037. National Geographic - Daily Photo
+038. wallhaven - Search
+039. 4KHD - Category
+040. 4KHD - Latest
+041. 4KUP - Popular
+042. 4KUP - Category
+043. 4KUP - Latest
+044. 4KUP - Tag
+045. 喷嚏 - 主题
+046. 喷嚏 - 图卦
+047. E-Hentai - Search
+048. E-Hentai - Tag
+049. MissKON - Top k days
+050. MissKON - Posts
+051. MissKON - Tag
+052. NASA - Cheng Kung University Mirror
+053. NASA - Astronomy Picture of the Day
+054. Google - Update
+
+
 📁 Category: 其他 (other.opml) - Count: 51
 ----------------------------------------
 001. 盯梢 - 频道
@@ -1410,61 +1468,6 @@ RSSHub Route List (Updated: 2026-12-12 15:20)
 049. 紳士漫畫 - 標籤更新
 050. Google - Alerts
 051. Google - Search
-
-
-📁 Category: 图片 (picture.opml) - Count: 51
-----------------------------------------
-001. yande.re - Popular Recent Posts
-002. Konachan.com Anime Wallpapers - Popular Recent Posts
-003. Konachan.com Anime Wallpapers - Popular Recent Posts
-004. EVERIA.CLUB - Latest
-005. EVERIA.CLUB - Search
-006. EVERIA.CLUB - Images with category
-007. EVERIA.CLUB - Images with tag
-008. Fantia - Search
-009. Fantia - User Posts
-010. Gelbooru - 标签查询
-011. Pinterest - User
-012. Pixabay - Search
-013. 500px 摄影社区 - 部落影集
-014. 8KCosplay - 最新
-015. 8KCosplay - 标签
-016. Skeb - Creator Works
-017. Voronoi - Editor's Pick Posts
-018. Voronoi - Home Posts
-019. Voronoi - Latest Posts
-020. Voronoi - Popular Posts
-021. Voronoi - Search Keyword Posts
-022. 1x.com - Gallery
-023. 北京天文馆 - 每日一图
-024. Booru - MMDArchive 标签查询
-025. CosplayTele - Category
-026. CosplayTele - Latest
-027. CosplayTele - Popular
-028. CosplayTele - Tag
-029. 极品性感美女 - 搜索
-030. 极品性感美女 - 分类
-031. 极品性感美女 - 本周热门
-032. kpopping - Pics
-033. Magnum Photos - Magazine
-034. National Geographic - Daily Photo
-035. wallhaven - Search
-036. 4KHD - Category
-037. 4KHD - Latest
-038. 4KUP - Popular
-039. 4KUP - Category
-040. 4KUP - Latest
-041. 4KUP - Tag
-042. 喷嚏 - 主题
-043. 喷嚏 - 图卦
-044. E-Hentai - Search
-045. E-Hentai - Tag
-046. MissKON - Top k days
-047. MissKON - Posts
-048. MissKON - Tag
-049. NASA - Cheng Kung University Mirror
-050. NASA - Astronomy Picture of the Day
-051. Google - Update
 
 
 📁 Category: Journal (journal.opml) - Count: 45
