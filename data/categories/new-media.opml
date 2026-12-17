@@ -53,8 +53,6 @@
       <outline type="rss" text="FoodTalks全球食品资讯网 - 最新资讯" title="FoodTalks全球食品资讯网 - 最新资讯" xmlUrl="https://rsshub.gamepp.cf/foodtalks" />
       <outline type="rss" text="香港 01 - 热门" title="香港 01 - 热门" xmlUrl="https://rsshub.gamepp.cf/hk01/hot" />
       <outline type="rss" text="香港 01 - 即時" title="香港 01 - 即時" xmlUrl="https://rsshub.gamepp.cf/hk01/latest" />
-      <outline type="rss" text="蓝点网 - 分类" title="蓝点网 - 分类" xmlUrl="https://rsshub.gamepp.cf/landiannews/category/sells" />
-      <outline type="rss" text="蓝点网 - 首页" title="蓝点网 - 首页" xmlUrl="https://rsshub.gamepp.cf/landiannews" />
       <outline type="rss" text="PANews - 专栏" title="PANews - 专栏" xmlUrl="https://rsshub.gamepp.cf/panewslab/author/166" />
       <outline type="rss" text="PANews - 快讯" title="PANews - 快讯" xmlUrl="https://rsshub.gamepp.cf/panewslab/news" />
       <outline type="rss" text="PANews - 深度" title="PANews - 深度" xmlUrl="https://rsshub.gamepp.cf/panewslab/profundity" />
@@ -239,6 +237,8 @@
       <outline type="rss" text="虎嗅 - 24 小时" title="虎嗅 - 24 小时" xmlUrl="https://rsshub.gamepp.cf/huxiu/moment" />
       <outline type="rss" text="虎嗅 - 搜索" title="虎嗅 - 搜索" xmlUrl="https://rsshub.gamepp.cf/huxiu/search/%E7%94%9F%E6%B4%BB" />
       <outline type="rss" text="虎嗅 - 标签" title="虎嗅 - 标签" xmlUrl="https://rsshub.gamepp.cf/huxiu/tag/291" />
+      <outline type="rss" text="蓝点网 - 分类" title="蓝点网 - 分类" xmlUrl="https://rsshub.gamepp.cf/landiannews/category/sells" />
+      <outline type="rss" text="蓝点网 - 首页" title="蓝点网 - 首页" xmlUrl="https://rsshub.gamepp.cf/landiannews" />
       <outline type="rss" text="雷峰网 - 业界资讯" title="雷峰网 - 业界资讯" xmlUrl="https://rsshub.gamepp.cf/leiphone/newsflash" />
       <outline type="rss" text="LINE - TODAY - Channel" title="LINE - TODAY - Channel" xmlUrl="https://rsshub.gamepp.cf/line/today/th/publisher/101048" />
       <outline type="rss" text="LINE - TODAY" title="LINE - TODAY" xmlUrl="https://rsshub.gamepp.cf/line/today" />

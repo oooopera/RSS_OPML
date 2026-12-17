@@ -31,10 +31,6 @@
       <outline type="rss" text="阿里云 - 数据库内核月报" title="阿里云 - 数据库内核月报" xmlUrl="https://rsshub.gamepp.cf/aliyun/database_month" />
       <outline type="rss" text="阿里云 - 开发者社区 - 主题" title="阿里云 - 开发者社区 - 主题" xmlUrl="https://rsshub.gamepp.cf/aliyun/developer/group/alitech" />
       <outline type="rss" text="安全客 - 分类订阅" title="安全客 - 分类订阅" xmlUrl="https://rsshub.gamepp.cf/anquanke/week" />
-      <outline type="rss" text="Anthropic - Engineering" title="Anthropic - Engineering" xmlUrl="https://rsshub.gamepp.cf/anthropic/engineering" />
-      <outline type="rss" text="Anthropic - News" title="Anthropic - News" xmlUrl="https://rsshub.gamepp.cf/anthropic/news" />
-      <outline type="rss" text="Anthropic - Frontier Red Team" title="Anthropic - Frontier Red Team" xmlUrl="https://rsshub.gamepp.cf/anthropic/red" />
-      <outline type="rss" text="Anthropic - Research" title="Anthropic - Research" xmlUrl="https://rsshub.gamepp.cf/anthropic/research" />
       <outline type="rss" text="AtCoder - Contests Archive" title="AtCoder - Contests Archive" xmlUrl="https://rsshub.gamepp.cf/atcoder/contest" />
       <outline type="rss" text="AtCoder - Posts" title="AtCoder - Posts" xmlUrl="https://rsshub.gamepp.cf/atcoder/post" />
       <outline type="rss" text="Augment Code - Blog" title="Augment Code - Blog" xmlUrl="https://rsshub.gamepp.cf/augmentcode/blog" />
@@ -113,6 +109,10 @@
       <outline type="rss" text="Windsurf - Blog" title="Windsurf - Blog" xmlUrl="https://rsshub.gamepp.cf/windsurf/blog" />
       <outline type="rss" text="Windsurf - Changelog" title="Windsurf - Changelog" xmlUrl="https://rsshub.gamepp.cf/windsurf/changelog" />
       <outline type="rss" text="Zed - Blog" title="Zed - Blog" xmlUrl="https://rsshub.gamepp.cf/zed/blog" />
+      <outline type="rss" text="Anthropic - Engineering" title="Anthropic - Engineering" xmlUrl="https://rsshub.gamepp.cf/anthropic/engineering" />
+      <outline type="rss" text="Anthropic - News" title="Anthropic - News" xmlUrl="https://rsshub.gamepp.cf/anthropic/news" />
+      <outline type="rss" text="Anthropic - Frontier Red Team" title="Anthropic - Frontier Red Team" xmlUrl="https://rsshub.gamepp.cf/anthropic/red" />
+      <outline type="rss" text="Anthropic - Research" title="Anthropic - Research" xmlUrl="https://rsshub.gamepp.cf/anthropic/research" />
       <outline type="rss" text="CSS-Tricks - Articles" title="CSS-Tricks - Articles" xmlUrl="https://rsshub.gamepp.cf/css-tricks/articles" />
       <outline type="rss" text="CSS-Tricks - CSS Guides" title="CSS-Tricks - CSS Guides" xmlUrl="https://rsshub.gamepp.cf/css-tricks/collections/2" />
       <outline type="rss" text="CSS-Tricks - Popular this month" title="CSS-Tricks - Popular this month" xmlUrl="https://rsshub.gamepp.cf/css-tricks/popular" />
