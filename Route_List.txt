@@ -1,4 +1,4 @@
-RSSHub Route List (Updated: 2026-12-17 06:52)
+RSSHub Route List (Updated: 2026-12-18 06:14)
 
 ============================================================
 
@@ -886,90 +886,90 @@ RSSHub Route List (Updated: 2026-12-17 06:52)
 008. 韭研公社 - 社群
 009. 巴伦周刊中文版 - 栏目
 010. Bitget - Announcement
-011. 金十数据 - 主题文章
-012. Seeking Alpha - Summary
-013. 华尔街见闻 - 财经日历
-014. 华尔街见闻 - 实时快讯
-015. 华尔街见闻 - 最热文章
-016. 华尔街见闻 - 资讯
-017. AInvest - Latest Article
-018. Followin - Home
-019. Followin - KOL
-020. Followin - News
-021. 深潮 TechFlow - 快讯
-022. 深潮 TechFlow - 首页
-023. 21财经 - 频道
-024. Blockworks - News
-025. BullionVault - Gold News
-026. 中国货币网 - 公告
-027. 中债资信评估有限责任公司 - 中债研究
-028. 中指研究院 - 报告
-029. 财联社 - 深度
-030. 财联社 - 热门文章排行榜
-031. 财联社 - 话题
-032. Cointelegraph - News
-033. CryptoSlate - News
-034. 中证网 - 中证视频
-035. DT 财经 - 数据侠专栏
-036. DT 财经 - 数据洞察
-037. FastBull - News Flash
-038. FastBull - News
-039. finviz - News
-040. finviz - US Stock News
-041. FX Markets - Channel
-042. 和讯网 - 创投行业新闻
-043. 中央汇金投资有限责任公司 - 资讯中心
-044. 中国投资者网 - 栏目
-045. 金色财经 - 分类
-046. 金色财经 - 首页
-047. 集思录 - 分类
-048. 集思录 - 广场
-049. 集思录 - 话题
-050. JPMorgan Chase - Research Topics
-051. 金融界 - 资讯
-052. 老虎社区 - 个人主页
-053. 联合资信评估股份有限公司 - 研究报告
-054. 麦肯锡 - 洞见
-055. 华储网 - 通知
-056. 每经网 - 分类
-057. 国家金融与发展实验室 - 研究
-058. 欧易 OKX - 公告
-059. Paradigm - Writing
-060. 前瞻网 - 文章列表
-061. 前瞻网 - 排行榜
-062. S&P Global - Ratings
-063. 上海证券交易所 - 上市公司信息最新公告披露
-064. 上海证券交易所 - 监管问询
-065. 上海证券交易所 - 本所业务规则
-066. 证券时报网 - 列表
-067. 证券时报网 - 热榜
-068. 深圳证券交易所 - 创业板项目动态
-069. 深圳证券交易所 - 上市公司公告
-070. 深圳证券交易所 - 问询函件
-071. 深圳证券交易所 - 上市公司公告
-072. 深圳证券交易所 - 本所业务规则
-073. 淘股吧 - 淘股论坛
-074. TheBlock - Category
-075. 律动 BlockBeats - 新闻快讯
-076. TokenInsight - Blogs
-077. TokenInsight - Research
-078. 乌拉邦 - 频道
-079. 乌拉邦 - 最新研报
-080. 挖贝网 - 热门推荐
-081. 雪球 - 热帖
-082. 雪球 - 股票信息
-083. 雪球 - 股票评论
-084. 雪球 - 今日话题
-085. 有知有行 - 有知文章
-086. 智通财经网 - 推荐
-087. 智篆商业 - analytic
-088. Bloomberg - Authors
-089. Bloomberg - Bloomberg Site
-090. CoinDesk - News
-091. 格隆汇 - 最热文章
-092. 格隆汇 - 主题文章
-093. 格隆汇 - 首页
-094. 格隆汇 - 搜索关键字
+011. Seeking Alpha - Summary
+012. 华尔街见闻 - 财经日历
+013. 华尔街见闻 - 实时快讯
+014. 华尔街见闻 - 最热文章
+015. 华尔街见闻 - 资讯
+016. AInvest - Latest Article
+017. Followin - Home
+018. Followin - KOL
+019. Followin - News
+020. 深潮 TechFlow - 快讯
+021. 深潮 TechFlow - 首页
+022. 21财经 - 频道
+023. Blockworks - News
+024. BullionVault - Gold News
+025. 中国货币网 - 公告
+026. 中债资信评估有限责任公司 - 中债研究
+027. 中指研究院 - 报告
+028. 财联社 - 深度
+029. 财联社 - 热门文章排行榜
+030. 财联社 - 话题
+031. Cointelegraph - News
+032. CryptoSlate - News
+033. 中证网 - 中证视频
+034. DT 财经 - 数据侠专栏
+035. DT 财经 - 数据洞察
+036. FastBull - News Flash
+037. FastBull - News
+038. finviz - News
+039. finviz - US Stock News
+040. FX Markets - Channel
+041. 和讯网 - 创投行业新闻
+042. 中央汇金投资有限责任公司 - 资讯中心
+043. 中国投资者网 - 栏目
+044. 金色财经 - 分类
+045. 金色财经 - 首页
+046. 集思录 - 分类
+047. 集思录 - 广场
+048. 集思录 - 话题
+049. JPMorgan Chase - Research Topics
+050. 金融界 - 资讯
+051. 老虎社区 - 个人主页
+052. 联合资信评估股份有限公司 - 研究报告
+053. 麦肯锡 - 洞见
+054. 华储网 - 通知
+055. 每经网 - 分类
+056. 国家金融与发展实验室 - 研究
+057. 欧易 OKX - 公告
+058. Paradigm - Writing
+059. 前瞻网 - 文章列表
+060. 前瞻网 - 排行榜
+061. S&P Global - Ratings
+062. 上海证券交易所 - 上市公司信息最新公告披露
+063. 上海证券交易所 - 监管问询
+064. 上海证券交易所 - 本所业务规则
+065. 证券时报网 - 列表
+066. 证券时报网 - 热榜
+067. 深圳证券交易所 - 创业板项目动态
+068. 深圳证券交易所 - 上市公司公告
+069. 深圳证券交易所 - 问询函件
+070. 深圳证券交易所 - 上市公司公告
+071. 深圳证券交易所 - 本所业务规则
+072. 淘股吧 - 淘股论坛
+073. TheBlock - Category
+074. 律动 BlockBeats - 新闻快讯
+075. TokenInsight - Blogs
+076. TokenInsight - Research
+077. 乌拉邦 - 频道
+078. 乌拉邦 - 最新研报
+079. 挖贝网 - 热门推荐
+080. 雪球 - 热帖
+081. 雪球 - 股票信息
+082. 雪球 - 股票评论
+083. 雪球 - 今日话题
+084. 有知有行 - 有知文章
+085. 智通财经网 - 推荐
+086. 智篆商业 - analytic
+087. Bloomberg - Authors
+088. Bloomberg - Bloomberg Site
+089. CoinDesk - News
+090. 格隆汇 - 最热文章
+091. 格隆汇 - 主题文章
+092. 格隆汇 - 首页
+093. 格隆汇 - 搜索关键字
+094. 金十数据 - 主题文章
 095. Finology Insider - Bullets
 096. Finology Insider - Most Viewed
 097. Finology Insider - Trending Topic

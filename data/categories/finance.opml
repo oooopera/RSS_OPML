@@ -15,7 +15,6 @@
       <outline type="rss" text="韭研公社 - 社群" title="韭研公社 - 社群" xmlUrl="https://rsshub.gamepp.cf/jiuyangongshe/community" />
       <outline type="rss" text="巴伦周刊中文版 - 栏目" title="巴伦周刊中文版 - 栏目" xmlUrl="https://rsshub.gamepp.cf/barronschina" />
       <outline type="rss" text="Bitget - Announcement" title="Bitget - Announcement" xmlUrl="https://rsshub.gamepp.cf/bitget/announcement/all/zh-CN" />
-      <outline type="rss" text="金十数据 - 主题文章" title="金十数据 - 主题文章" xmlUrl="https://rsshub.gamepp.cf/jin10/topic/397" />
       <outline type="rss" text="Seeking Alpha - Summary" title="Seeking Alpha - Summary" xmlUrl="https://rsshub.gamepp.cf/seekingalpha/TSM/transcripts" />
       <outline type="rss" text="华尔街见闻 - 财经日历" title="华尔街见闻 - 财经日历" xmlUrl="https://rsshub.gamepp.cf/wallstreetcn/calendar" />
       <outline type="rss" text="华尔街见闻 - 实时快讯" title="华尔街见闻 - 实时快讯" xmlUrl="https://rsshub.gamepp.cf/wallstreetcn/live" />
@@ -99,6 +98,7 @@
       <outline type="rss" text="格隆汇 - 主题文章" title="格隆汇 - 主题文章" xmlUrl="https://rsshub.gamepp.cf/gelonghui/subject/4" />
       <outline type="rss" text="格隆汇 - 首页" title="格隆汇 - 首页" xmlUrl="https://rsshub.gamepp.cf/gelonghui/home" />
       <outline type="rss" text="格隆汇 - 搜索关键字" title="格隆汇 - 搜索关键字" xmlUrl="https://rsshub.gamepp.cf/gelonghui/keyword/%E6%97%A9%E6%8A%A5" />
+      <outline type="rss" text="金十数据 - 主题文章" title="金十数据 - 主题文章" xmlUrl="https://rsshub.gamepp.cf/jin10/topic/397" />
       <outline type="rss" text="Finology Insider - Bullets" title="Finology Insider - Bullets" xmlUrl="https://rsshub.gamepp.cf/finology/bullets" />
       <outline type="rss" text="Finology Insider - Most Viewed" title="Finology Insider - Most Viewed" xmlUrl="https://rsshub.gamepp.cf/finology/most-viewed" />
       <outline type="rss" text="Finology Insider - Trending Topic" title="Finology Insider - Trending Topic" xmlUrl="https://rsshub.gamepp.cf/finology/tag/startups" />
