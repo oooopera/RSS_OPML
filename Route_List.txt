@@ -1,1522 +1,1522 @@
-RSSHub Route List (Updated: 2026-12-18 06:14)
+RSSHub Route List (Updated: 2026-12-19 05:55)
 
 ============================================================
 
 📁 Category: 新媒体 (new-media.opml) - Count: 257
 ----------------------------------------
-001. 网易公开课 - 网易号（通用）
-002. 网易公开课 - 栏目
-003. 网易公开课 - 专栏
-004. 网易公开课 - 人间
-005. 网易公开课 - 今日关注
-006. 网易公开课 - 更新
-007. 加美财经 - 分类
-008. Jones Lang LaSalle - Trends & Insights
-009. 链新闻 ABMedia - 首页最新新闻
-010. Amz123 - AMZ123 快讯
-011. Chub - Characters
-012. 健康界 - 首页
-013. e 公司 - 快讯
-014. 靠谱新闻 - 全部
-015. Mirror - User
-016. MyGoPen - 分類
-017. Sakamichi Series 坂道系列官网资讯 - Nogizaka46 Blog 乃木坂 46 博客
-018. zyw - 今日热榜
-019. 爆料公社 - 動態
-020. 樊登读书 - 樊登福州运营中心
-021. 后续 - Live
-022. 后续 - 专栏
-023. 后续 - 跟踪
-024. 阿里研究院 - 资讯
-025. 全国港澳研究会 - 分类
-026. 差评 - 快讯
-027. 差评 - 资讯
-028. 差评 - 图片墙
-029. 大河财立方 - 新闻
-030. Foresight News - 文章
-031. Foresight News - 专栏
-032. Foresight News - 精选资讯
-033. Foresight News - 快讯
-034. 中国科普博览 - 直播回看
-035. 麻省理工科技评论 - 首页
-036. Newslaundry - Explainer
-037. Newslaundry - Explains
-038. Newslaundry - Reports
-039. Newslaundry - Shot
-040. Odaily 星球日报 - 快讯
-041. Odaily 星球日报 - 搜索快讯
-042. Odaily 星球日报 - 活动
-043. Odaily 星球日报 - 文章
-044. PetCity 毛孩日常 - 分類
-045. 知园 - Newsletter
-046. FoodTalks全球食品资讯网 - 最新资讯
-047. 香港 01 - 热门
-048. 香港 01 - 即時
-049. PANews - 专栏
-050. PANews - 快讯
-051. PANews - 深度
-052. UNTAG - 分类
-053. UNTAG - 时间线
-054. UNTAG - 专题
-055. 10000万联网 - 新闻
-056. 199it - 资讯
-057. 52hrtt 华人头条 - 新闻
-058. 論盡媒體 AllAboutMacau Media - 话题
-059. Access Briefing - Articles
-060. 广告门 - 案例库
-061. 广告门 - 最新文章
-062. 电獭少女 - 当前精选主题列表
-063. 电獭少女 - 精选主题
-064. 电獭少女 - 分类
-065. AG⓪RA - 零博客
-066. AG⓪RA - 共和報
-067. 中国农业农村信息网 - 分类
-068. AI工具集 - 每日AI资讯
-069. AIbase - AI日报
-070. AIbase - 发现
-071. AIbase - 资讯
-072. AIbase - 标签
-073. 艾莱资讯 - 世界轨道交通资讯网
-074. AppleInsider - Category
-075. 亚洲水果 - 果蔬品项
-076. 亚洲水果 - 行业资讯
-077. 白鲸出海 - 资讯
-078. 字节点击 - 标签
-079. C114 通信网 - 滚动资讯
-080. CBNData - 看点
-081. 中国五矿化工进出口商会 - 通用
-082. 全球化智库 - 动态
-083. 国家高端智库 / 综合开发研究院 - 栏目
-084. 通識・現代中國 - 議題熱話
-085. 中国钢铁工业协会 - 栏目
-086. 投中网 - 分类
-087. 充电头网 - 最新资讯
-088. 中国黄金协会 - 分类
-089. 消费者委员会 - 文章
-090. 萃嶺网 - 分类
-091. DCFever - 新聞中心
-092. DCFever - 測試報告
-093. DCFever - 二手市集
-094. 得到 - 知识城邦
-095. 得到 - 得到文章
-096. 得到 - 文章
-097. 得到 - 首页
-098. DeepL - Blog
-099. DeepMind - Blog
-100. 德恒律师事务所 - 德恒探索
-101. 电动邦 - 资讯
-102. Digital Camera World - News
-103. EU Disinfo Lab - Publications
-104. DN.com - News
-105. 东西智库 - 分类
-106. ePrice - 最新消息
-107. Esquire Hong Kong - Tag
-108. 歐洲動態（國際） - 最新
-109. 中房网 - 列表
-110. FashionNetwork - FashionNetwork 中国
-111. Focus Taiwan - Category
-112. 财富中文网 - 分类
-113. 自由微信 - 公众号
-114. Follow The Money - 文章
-115. 极客公园 - 栏目
-116. Grist - Latest Articles
-117. Grist - Topic
-118. Grist - Featured
-119. 观察者网 - 观学院
-120. 观察者网 - 头条
-121. 观察者网 - 首页
-122. 观察者网 - 个人主页文章
-123. Harvard Health Publishing - Health Blog
-124. Harvard Business Review - Topic
-125. 白话区块链 - 首页
-126. 白话区块链 - 科普
-127. 白话区块链 - 快讯
-128. 珠海网 - 栏目
-129. 爱范儿 - 分类
-130. 爱范儿 - 首页
-131. 爱范儿 - 快讯
-132. 凤凰网 - 大风号
-133. i黑马网 - 推荐
-134. 米课 - 米课圈精华
-135. The Indian Express - Section
-136. InfoQ 中文 - 推荐
-137. InfoQ 中文 - 话题
-138. 聚美丽 - 首页资讯
-139. 君合律师事务所 - 君合法评
-140. KBS - News
-141. KBS - Today
+001. 网易公开课 - 更新
+002. 网易公开课 - 网易号（通用）
+003. 网易公开课 - 栏目
+004. 网易公开课 - 专栏
+005. 网易公开课 - 人间
+006. 网易公开课 - 今日关注
+007. 10000万联网 - 新闻
+008. 199it - 资讯
+009. 36kr - 资讯热榜
+010. 36kr - 资讯, 快讯, 用户文章, 主题文章, 专题文章, 搜索文章, 搜索快讯
+011. 52hrtt 华人头条 - 新闻
+012. 論盡媒體 AllAboutMacau Media - 话题
+013. 链新闻 ABMedia - 首页最新新闻
+014. Access Briefing - Articles
+015. 广告门 - 案例库
+016. 广告门 - 最新文章
+017. AEON - Categories
+018. AEON - Types
+019. 电獭少女 - 当前精选主题列表
+020. 电獭少女 - 精选主题
+021. 电獭少女 - 分类
+022. AG⓪RA - 零博客
+023. AG⓪RA - 共和報
+024. 中国农业农村信息网 - 分类
+025. AI工具集 - 每日AI资讯
+026. AIbase - AI日报
+027. AIbase - 发现
+028. AIbase - 资讯
+029. AIbase - 标签
+030. 阿里研究院 - 资讯
+031. 艾莱资讯 - 世界轨道交通资讯网
+032. Amz123 - AMZ123 快讯
+033. AppleInsider - Category
+034. 亚洲水果 - 果蔬品项
+035. 亚洲水果 - 行业资讯
+036. 白鲸出海 - 资讯
+037. 爆料公社 - 動態
+038. 字节点击 - 标签
+039. C114 通信网 - 滚动资讯
+040. 全国港澳研究会 - 分类
+041. 加美财经 - 分类
+042. CBNData - 看点
+043. 中国五矿化工进出口商会 - 通用
+044. 全球化智库 - 动态
+045. 国家高端智库 / 综合开发研究院 - 栏目
+046. 差评 - 图片墙
+047. 差评 - 资讯
+048. 差评 - 快讯
+049. 通識・現代中國 - 議題熱話
+050. 中国钢铁工业协会 - 栏目
+051. 投中网 - 分类
+052. 充电头网 - 最新资讯
+053. Chub - Characters
+054. 健康界 - 首页
+055. cnBeta.COM - 分类
+056. cnBeta.COM - 头条资讯
+057. cnBeta.COM - 主题
+058. 中国黄金协会 - 分类
+059. CoinDesk - 新闻周刊
+060. 消费者委员会 - 文章
+061. 萃嶺网 - 分类
+062. 创业邦 - 作者
+063. 创业邦 - 标签
+064. 大河财立方 - 新闻
+065. DCFever - 新聞中心
+066. DCFever - 測試報告
+067. DCFever - 二手市集
+068. 得到 - 得到文章
+069. 得到 - 文章
+070. 得到 - 知识城邦
+071. 得到 - 首页
+072. DeepL - Blog
+073. DeepMind - Blog
+074. 德恒律师事务所 - 德恒探索
+075. 电动邦 - 资讯
+076. Digital Camera World - News
+077. EU Disinfo Lab - Publications
+078. DN.com - News
+079. 樊登读书 - 樊登福州运营中心
+080. 东西智库 - 分类
+081. e 公司 - 快讯
+082. ePrice - 最新消息
+083. Esquire Hong Kong - Tag
+084. 歐洲動態（國際） - 最新
+085. 中房网 - 列表
+086. FashionNetwork - FashionNetwork 中国
+087. Focus Taiwan - Category
+088. FoodTalks全球食品资讯网 - 最新资讯
+089. Foresight News - 文章
+090. Foresight News - 专栏
+091. Foresight News - 精选资讯
+092. Foresight News - 快讯
+093. 财富中文网 - 分类
+094. 自由微信 - 公众号
+095. Follow The Money - 文章
+096. 机核网 - 播客
+097. 极客公园 - 栏目
+098. Google - News
+099. Grist - Featured
+100. Grist - Latest Articles
+101. Grist - Topic
+102. 观察者网 - 头条
+103. 观察者网 - 首页
+104. 观察者网 - 观学院
+105. 观察者网 - 个人主页文章
+106. 果壳网 - 科学人
+107. Harvard Health Publishing - Health Blog
+108. Harvard Business Review - Topic
+109. 白话区块链 - 首页
+110. 白话区块链 - 科普
+111. 白话区块链 - 快讯
+112. 珠海网 - 栏目
+113. 香港 01 - 热门
+114. 香港 01 - 即時
+115. 后续 - 专栏
+116. 后续 - Live
+117. 后续 - 跟踪
+118. 虎嗅 - 资讯
+119. 虎嗅 - 源流
+120. 虎嗅 - 文集
+121. 虎嗅 - 24 小时
+122. 虎嗅 - 搜索
+123. 虎嗅 - 标签
+124. 爱范儿 - 分类
+125. 爱范儿 - 快讯
+126. 爱范儿 - 首页
+127. 凤凰网 - 大风号
+128. i黑马网 - 推荐
+129. 米课 - 米课圈精华
+130. The Indian Express - Section
+131. InfoQ 中文 - 推荐
+132. InfoQ 中文 - 话题
+133. Jones Lang LaSalle - Trends & Insights
+134. 聚美丽 - 首页资讯
+135. 君合律师事务所 - 君合法评
+136. 靠谱新闻 - 全部
+137. KBS - News
+138. KBS - Today
+139. 中国科普博览 - 直播回看
+140. 蓝点网 - 分类
+141. 蓝点网 - 首页
 142. 晚点 LatePost - 报道
-143. Live Universal Awareness Map - 实时消息
-144. 龙腾网 - 网站翻译
-145. LVV2 - 24 小时点击排行 Top 10
-146. Macfilos - Blog
-147. Malaysiakini - News
-148. Matters - Author
-149. Matters - Latest, heat, essence
-150. Matters - Tags
-151. 梅斯医学 MedSci - 资讯
-152. 美食天下 - 菜谱
-153. 移动支付网 - 新闻
-154. Nautilus - Topics
-155. Netflix - Newsroom
-156. 上下游 News&Market - 分類
-157. 壹蘋新聞網 - 最新新聞
-158. NGOCN - 首页
-159. 鸟哥笔记 - 今日事
-160. 鸟哥笔记 - 分类目录
-161. 隆众资讯 - 资讯
-162. Onet - News
-163. Patreon - Home
-164. 铅笔道 - 文章列表
-165. 品玩 - 实时要闻
-166. 品玩 - 话题动态
-167. PixelsTech - Feed
-168. Psyche - Topics
-169. 全民健康网 - 新闻
-170. 早报网 - 每日早报
-171. Quanta Magazine - Archive
-172. QuestMobile - 行业研究报告
-173. Radio-Canada.ca - Latest News
-174. Readhub - 每日早报
-175. Readhub - 分类
-176. Rebase Network - Web3 Geek Daily
-177. Samsung - Research Blog
-178. 科学网 - 精选博客
-179. Scientific American - Podcasts
-180. Secret San francisco - Category
-181. Sensor Tower - Blog
-182. 簡訊設計 - 志祺七七
-183. 少数派 sspai - 作者动态
-184. 少数派 sspai - Shortcuts Gallery
-185. 少数派 sspai - 专题
-186. 少数派 sspai - 作者
-187. 少数派 sspai - 专栏
-188. 少数派 sspai - 首页
-189. 少数派 sspai - Matrix
-190. 少数派 sspai - 会员社区
-191. 少数派 sspai - 付费专栏文章更新
-192. 少数派 sspai - 标签订阅
-193. 少数派 sspai - 专题内文章更新
-194. 少数派 sspai - 最新上架付费专栏
-195. 創新拿鐵 - 分类
-196. 風傳媒 - 频道
-197. 風傳媒 - 分类
-198. TechCrunch - News
-199. TechPowerUp - Reviews
-200. TechSir - 最新资讯
-201. 腾讯 - 作者
-202. River.to (江河日下) - 分类
-203. The Verge - Category
-204. ThoughtCo - Category
-205. 腾讯研究院 - 最近更新
-206. TOPYS - 关键字
-207. TrendForce - News
-208. Vertikal.net - News Archive
-209. 歪脑 - 主题
-210. 湾区日报 - 最新推荐
-211. Wikipedia - Current Events
-212. 乌有之乡 - 栏目
-213. 小刀娱乐网 - 分类
-214. 小专栏 - 专栏
-215. 未知文明 - 分类
-216. 36kr - 资讯, 快讯, 用户文章, 主题文章, 专题文章, 搜索文章, 搜索快讯
-217. 36kr - 资讯热榜
-218. AEON - Categories
-219. AEON - Types
-220. cnBeta.COM - 分类
-221. cnBeta.COM - 头条资讯
-222. cnBeta.COM - 主题
-223. CoinDesk - 新闻周刊
-224. 创业邦 - 作者
-225. 创业邦 - 标签
-226. 果壳网 - 科学人
-227. 虎嗅 - 资讯
-228. 虎嗅 - 源流
-229. 虎嗅 - 文集
-230. 虎嗅 - 24 小时
-231. 虎嗅 - 搜索
-232. 虎嗅 - 标签
-233. 蓝点网 - 分类
-234. 蓝点网 - 首页
-235. 雷峰网 - 业界资讯
-236. LINE - TODAY - Channel
-237. LINE - TODAY
-238. 罗戈网 - 报告
-239. 快科技 - 分类
-240. 快科技 - 排行
-241. 快科技 - 更多分类
-242. 量子位 - 分类
-243. 量子位 - 标签
-244. 腾讯网 - 微信读书榜单
-245. 软餐 - 搜索
-246. The Initium - App
-247. The Initium - 栏目
-248. 钛媒体 - 快报
-249. 钛媒体 - 最新
-250. 钛媒体 - 最新
-251. 報導者 - 分類
-252. 報導者 - 最新
-253. 人人都是产品经理 - 天天问
-254. 人人都是产品经理 - 热门文章
-255. 新片场 - 发现
-256. 机核网 - 播客
-257. Google - News
+143. 雷峰网 - 业界资讯
+144. LINE - TODAY - Channel
+145. LINE - TODAY
+146. Live Universal Awareness Map - 实时消息
+147. 罗戈网 - 报告
+148. 龙腾网 - 网站翻译
+149. LVV2 - 24 小时点击排行 Top 10
+150. Macfilos - Blog
+151. Malaysiakini - News
+152. Matters - Author
+153. Matters - Latest, heat, essence
+154. Matters - Tags
+155. 梅斯医学 MedSci - 资讯
+156. 美食天下 - 菜谱
+157. Mirror - User
+158. 麻省理工科技评论 - 首页
+159. 移动支付网 - 新闻
+160. 快科技 - 更多分类
+161. 快科技 - 分类
+162. 快科技 - 排行
+163. MyGoPen - 分類
+164. Nautilus - Topics
+165. Netflix - Newsroom
+166. Newslaundry - Explainer
+167. Newslaundry - Explains
+168. Newslaundry - Reports
+169. Newslaundry - Shot
+170. 上下游 News&Market - 分類
+171. 壹蘋新聞網 - 最新新聞
+172. NGOCN - 首页
+173. 鸟哥笔记 - 分类目录
+174. 鸟哥笔记 - 今日事
+175. Sakamichi Series 坂道系列官网资讯 - Nogizaka46 Blog 乃木坂 46 博客
+176. Odaily 星球日报 - 活动
+177. Odaily 星球日报 - 快讯
+178. Odaily 星球日报 - 文章
+179. Odaily 星球日报 - 搜索快讯
+180. 隆众资讯 - 资讯
+181. Onet - News
+182. PANews - 专栏
+183. PANews - 快讯
+184. PANews - 深度
+185. Patreon - Home
+186. 铅笔道 - 文章列表
+187. 品玩 - 实时要闻
+188. 品玩 - 话题动态
+189. PixelsTech - Feed
+190. Psyche - Topics
+191. 量子位 - 分类
+192. 量子位 - 标签
+193. 全民健康网 - 新闻
+194. 腾讯网 - 微信读书榜单
+195. 早报网 - 每日早报
+196. Quanta Magazine - Archive
+197. QuestMobile - 行业研究报告
+198. Radio-Canada.ca - Latest News
+199. Readhub - 每日早报
+200. Readhub - 分类
+201. Rebase Network - Web3 Geek Daily
+202. 软餐 - 搜索
+203. Samsung - Research Blog
+204. 科学网 - 精选博客
+205. Scientific American - Podcasts
+206. Secret San francisco - Category
+207. Sensor Tower - Blog
+208. 簡訊設計 - 志祺七七
+209. 少数派 sspai - 作者动态
+210. 少数派 sspai - 作者
+211. 少数派 sspai - 专栏
+212. 少数派 sspai - 首页
+213. 少数派 sspai - Matrix
+214. 少数派 sspai - 会员社区
+215. 少数派 sspai - 付费专栏文章更新
+216. 少数派 sspai - 最新上架付费专栏
+217. 少数派 sspai - Shortcuts Gallery
+218. 少数派 sspai - 标签订阅
+219. 少数派 sspai - 专题内文章更新
+220. 少数派 sspai - 专题
+221. 創新拿鐵 - 分类
+222. 風傳媒 - 频道
+223. 風傳媒 - 分类
+224. TechCrunch - News
+225. TechPowerUp - Reviews
+226. TechSir - 最新资讯
+227. 腾讯 - 作者
+228. River.to (江河日下) - 分类
+229. The Initium - App
+230. The Initium - 栏目
+231. PetCity 毛孩日常 - 分類
+232. The Verge - Category
+233. ThoughtCo - Category
+234. 腾讯研究院 - 最近更新
+235. 钛媒体 - 最新
+236. 钛媒体 - 最新
+237. 钛媒体 - 快报
+238. TOPYS - 关键字
+239. TrendForce - News
+240. 報導者 - 分類
+241. 報導者 - 最新
+242. UNTAG - 分类
+243. UNTAG - 时间线
+244. UNTAG - 专题
+245. Vertikal.net - News Archive
+246. 歪脑 - 主题
+247. 湾区日报 - 最新推荐
+248. Wikipedia - Current Events
+249. 人人都是产品经理 - 热门文章
+250. 人人都是产品经理 - 天天问
+251. 乌有之乡 - 栏目
+252. 小刀娱乐网 - 分类
+253. 小专栏 - 专栏
+254. 新片场 - 发现
+255. 未知文明 - 分类
+256. 知园 - Newsletter
+257. zyw - 今日热榜
 
 
 📁 Category: University (university.opml) - Count: 150
 ----------------------------------------
-001. Chinese Academy of Geological Sciences - 研究生院
-002. Institute of Science Tokyo - News
-003. 湖南大学 - 校园招聘
-004. Beijing Jiaotong University - 研究生院
-005. 北京师范大学 - 党委学生工作部
-006. 北京师范大学 - 教务部（研究生院）
-007. 北京航空航天大学 - 图书馆 - 新书速递
-008. 北京邮电大学 - 教务处
-009. 北京邮电大学 - 人才招聘
-010. 北京邮电大学 - 网络空间安全学院 - 通知公告
-011. 中国科学院 - 电工研究所 科研动态
-012. 中南大学 - 就业信息网招聘信息
-013. 中南大学 - 校长信箱
-014. 中国传媒大学 - 研究生招生网
-015. CUPL - 教务处通知公告
-016. 东莞理工学院 - 教务部通知公告
-017. 广东外语外贸大学 - 新闻
-018. 广东外语外贸大学 - 新闻学院-新闻中心
-019. 广西民族大学 - 人工智能学院通知公告
-020. 广西民族大学 - 图书馆最新消息
-021. 哈尔滨工业大学 - 研究生院
-022. 哈尔滨工业大学 - 今日哈工大
-023. 哈尔滨工业大学（深圳） - 新闻中心
-024. 哈尔滨工业大学（威海） - 今日工大 - 通知公告
-025. 哈尔滨理工大学 - 教务处
-026. 哈尔滨理工大学 - 图书馆
-027. 华中科技大学 - 研究生院
-028. 华中科技大学 - 机械科学与工程学院
-029. 华中科技大学 - 研究生院通知公告
-030. 吉林大学 - 教务通知
-031. 吉林大学 - 物理学院
-032. 南开大学 - 人工智能学院
-033. 南开大学 - 计算机学院
-034. 南开大学 - 研究生院
-035. 南开大学 - 教务处通知公告
-036. 南开大学 - 通知公告
-037. 南开大学 - 研究生招生网
-038. 华北电力大学 - 北京校区研究生院
-039. National Cheng Kung University - CSIE News
-040. National Cheng Kung University - Phys News
-041. 南昌大学 - 教务通知
-042. 华北水利水电大学 - 学校通知
-043. 东北大学 - 研究生招生信息网
-044. 南京大学 - 本科生院
-045. 南京大学 - 人才招聘网
-046. 南京大学 - 本科迎新
-047. 南京大学 - 大学外语部
-048. 南京大学 - 研究生院
-049. 南京大学 - 校医院
-050. 南京大学 - ITSC 信息中心
-051. 南京大学 - 科学技术处
-052. 南京大学 - 招标办公室
-053. 南京大学 - 资产管理处
-054. 南京理工大学 - 研究生院
-055. 中国人民解放军国防科技大学 - 研究生院
-056. 南京信息工程大学 - 南信大信息公告栏
-057. 南京信息工程大学 - 教务处
-058. 南京信息工程大学 - 南信大学生工作处
-059. 齐鲁工业大学 - 通知公告
-060. Renmin University of China - 高瓴人工智能学院
-061. 华南理工大学 - 广州国际校区 - 新闻聚焦
-062. 华南理工大学 - 广州国际校区 - 通知公告
-063. 华南理工大学 - 机械与汽车工程学院 - 通知公告
-064. 东南大学 - 网络空间安全学院 - 通知公告
-065. 东南大学 - 研究生院全部公告
-066. 东南大学 - 研究生招生网通知公告
-067. 上海电力大学 - 新闻网与学院通知
-068. 上海外国语大学 - 上外新闻
-069. 上海海事大学 - 教务信息
-070. 上海大学 - 国际部港澳台办公室
-071. 上海大学 - 研究生院
-072. 上海大学 - 官网通知公告
-073. 上海大学 - 校园看点
-074. 四川农业大学 - 教务处
-075. 西南交通大学 - 就业招聘信息
-076. 西南交通大学 - 地球科学与工程学院
-077. 西南交通大学 - 教务网
-078. 西南交通大学 - 计算机与人工智能学院
-079. 西南交通大学 - 扬华素质网
-080. 西南石油大学 - 办公网
-081. 西南石油大学 - 教务处
-082. 西南石油大学 - 计算机与软件学院
-083. 深圳大学 - 研究生招生网
-084. Tianjin University 天津大学 - College of Intelligence and Computing
-085. Tianjin University 天津大学 - News
-086. Tianjin University 天津大学 - Admission Office of Graduate
-087. 清华大学 - 图书馆资源动态
-088. 中国科学院大学 - 人工智能学院
-089. 电子科技大学 - 研究生院
-090. 电子科技大学 - 教务处
-091. 电子科技大学 - 新闻中心
-092. 中国石油大学（华东） - 教务处
-093. 中国石油大学（华东） - 主页
-094. 中国石油大学（华东） - 研究生院通知公告
-095. 北京科技大学 - 研究生院
-096. 中国科学技术大学 - 研究生院
-097. 中国科学技术大学 - 官网通知公告
-098. 中国科学技术大学 - 教务处通知新闻
-099. 中国科学技术大学 - 数学科学学院
-100. 中国科学技术大学 - 信息科学技术学院
-101. 武汉大学 - 计算机学院公告
-102. 武汉大学 - 研究生院
-103. 武汉大学 - 新闻网
-104. 西安财经大学 - 教务处
-105. 西安电子科技大学 - 计算机科学与技术学院
-106. 西安电子科技大学 - 研究生院/卓越工程师学院
-107. 西安电子科技大学 - 教务处
-108. 西安交通大学 - 教务处
-109. 西安交通大学 - 电气学院通知
-110. 西安交通大学 - 研究生院通知公告
-111. 西安交通大学 - 就业创业中心
-112. 西安交通大学 - 研究生招生信息网
-113. 浙江中医药大学 - 教务处
-114. 浙江大学 - 就业服务平台
-115. 浙江大学 - 控制学院通知
-116. 浙江大学 - 软件学院
-117. 浙江大学 - 软件学院
-118. 浙江大学 - 研究生院
-119. 中南财经政法大学 - 通知公告
-120. 杭州电子科技大学 - 计算机学院 - 通知公告
-121. 杭州电子科技大学 - 计算机学院 - 研究生通知
-122. 杭州电子科技大学 - 自动化学院
-123. 合肥工业大学 - 合肥校区通知
-124. 合肥工业大学 - 宣城校区通知
-125. 哈尔滨工程大学 - 大型招聘会
-126. 哈尔滨工程大学 - 船舶工程学院
-127. 哈尔滨工程大学 - 本科生院工作通知
-128. 哈尔滨工程大学 - 研究生院
-129. 哈尔滨工程大学 - 就业服务平台
-130. Nanjing University of the Arts 南京艺术学院 - Library
-131. 北京大学 - 生命科学学院近期讲座
-132. 北京大学 - 观点 - 国家发展研究院
-133. 北京大学 - 研究生招生网
-134. 北京大学 - 每周一推 - 中国政治学研究中心
-135. 北京大学 - 软件与微电子学院 - 招生通知
-136. 华南师范大学 - 计算机学院竞赛通知
-137. 华南师范大学 - 教务处通知
-138. 华南师范大学 - 图书馆通知
-139. 华南师范大学 - 软件学院通知公告
-140. 华南师范大学 - 研究生院通知公告
-141. 四川大学 - 教务处通知公告
-142. 四川大学 - 匹兹堡学院通知
-143. 上海交通大学 - 研究生通知公告
-144. 上海交通大学 - 教务处通知公告
-145. 上海交通大学 - 电子信息与电气工程学院
-146. 上海交通大学 - 研究生招生网招考信息
-147. 同济大学 - 本科生院通知公告
-148. 同济大学 - 研究生院通知公告
-149. 同济大学 - 研究生招生网通知公告
-150. 同济大学 - 经济与管理学院通知
+001. Beijing Jiaotong University - 研究生院
+002. 北京师范大学 - 党委学生工作部
+003. 北京师范大学 - 教务部（研究生院）
+004. 北京航空航天大学 - 图书馆 - 新书速递
+005. 北京邮电大学 - 教务处
+006. 北京邮电大学 - 人才招聘
+007. 北京邮电大学 - 网络空间安全学院 - 通知公告
+008. Chinese Academy of Geological Sciences - 研究生院
+009. 中国科学院 - 电工研究所 科研动态
+010. 中南大学 - 就业信息网招聘信息
+011. 中南大学 - 校长信箱
+012. 中国传媒大学 - 研究生招生网
+013. CUPL - 教务处通知公告
+014. 东莞理工学院 - 教务部通知公告
+015. 广东外语外贸大学 - 新闻
+016. 广东外语外贸大学 - 新闻学院-新闻中心
+017. 广西民族大学 - 人工智能学院通知公告
+018. 广西民族大学 - 图书馆最新消息
+019. 杭州电子科技大学 - 自动化学院
+020. 杭州电子科技大学 - 计算机学院 - 通知公告
+021. 杭州电子科技大学 - 计算机学院 - 研究生通知
+022. 合肥工业大学 - 合肥校区通知
+023. 合肥工业大学 - 宣城校区通知
+024. 哈尔滨工业大学 - 研究生院
+025. 哈尔滨工业大学 - 今日哈工大
+026. 哈尔滨工业大学（深圳） - 新闻中心
+027. 哈尔滨工业大学（威海） - 今日工大 - 通知公告
+028. 湖南大学 - 校园招聘
+029. 哈尔滨工程大学 - 大型招聘会
+030. 哈尔滨工程大学 - 就业服务平台
+031. 哈尔滨工程大学 - 船舶工程学院
+032. 哈尔滨工程大学 - 本科生院工作通知
+033. 哈尔滨工程大学 - 研究生院
+034. 哈尔滨理工大学 - 教务处
+035. 哈尔滨理工大学 - 图书馆
+036. 华中科技大学 - 研究生院
+037. 华中科技大学 - 机械科学与工程学院
+038. 华中科技大学 - 研究生院通知公告
+039. Institute of Science Tokyo - News
+040. 吉林大学 - 教务通知
+041. 吉林大学 - 物理学院
+042. 南开大学 - 人工智能学院
+043. 南开大学 - 计算机学院
+044. 南开大学 - 研究生院
+045. 南开大学 - 教务处通知公告
+046. 南开大学 - 通知公告
+047. 南开大学 - 研究生招生网
+048. 华北电力大学 - 北京校区研究生院
+049. National Cheng Kung University - CSIE News
+050. National Cheng Kung University - Phys News
+051. 南昌大学 - 教务通知
+052. 华北水利水电大学 - 学校通知
+053. 东北大学 - 研究生招生信息网
+054. 南京大学 - 本科迎新
+055. 南京大学 - 大学外语部
+056. 南京大学 - 研究生院
+057. 南京大学 - 校医院
+058. 南京大学 - ITSC 信息中心
+059. 南京大学 - 本科生院
+060. 南京大学 - 人才招聘网
+061. 南京大学 - 科学技术处
+062. 南京大学 - 招标办公室
+063. 南京大学 - 资产管理处
+064. 南京理工大学 - 研究生院
+065. Nanjing University of the Arts 南京艺术学院 - Library
+066. 中国人民解放军国防科技大学 - 研究生院
+067. 南京信息工程大学 - 南信大信息公告栏
+068. 南京信息工程大学 - 教务处
+069. 南京信息工程大学 - 南信大学生工作处
+070. 北京大学 - 生命科学学院近期讲座
+071. 北京大学 - 观点 - 国家发展研究院
+072. 北京大学 - 研究生招生网
+073. 北京大学 - 每周一推 - 中国政治学研究中心
+074. 北京大学 - 软件与微电子学院 - 招生通知
+075. 齐鲁工业大学 - 通知公告
+076. Renmin University of China - 高瓴人工智能学院
+077. 华南师范大学 - 计算机学院竞赛通知
+078. 华南师范大学 - 教务处通知
+079. 华南师范大学 - 图书馆通知
+080. 华南师范大学 - 软件学院通知公告
+081. 华南师范大学 - 研究生院通知公告
+082. 四川大学 - 教务处通知公告
+083. 四川大学 - 匹兹堡学院通知
+084. 华南理工大学 - 广州国际校区 - 新闻聚焦
+085. 华南理工大学 - 广州国际校区 - 通知公告
+086. 华南理工大学 - 机械与汽车工程学院 - 通知公告
+087. 东南大学 - 网络空间安全学院 - 通知公告
+088. 东南大学 - 研究生院全部公告
+089. 东南大学 - 研究生招生网通知公告
+090. 上海电力大学 - 新闻网与学院通知
+091. 上海外国语大学 - 上外新闻
+092. 上海海事大学 - 教务信息
+093. 上海大学 - 国际部港澳台办公室
+094. 上海大学 - 研究生院
+095. 上海大学 - 官网通知公告
+096. 上海大学 - 校园看点
+097. 四川农业大学 - 教务处
+098. 上海交通大学 - 研究生通知公告
+099. 上海交通大学 - 教务处通知公告
+100. 上海交通大学 - 电子信息与电气工程学院
+101. 上海交通大学 - 研究生招生网招考信息
+102. 西南交通大学 - 地球科学与工程学院
+103. 西南交通大学 - 教务网
+104. 西南交通大学 - 就业招聘信息
+105. 西南交通大学 - 计算机与人工智能学院
+106. 西南交通大学 - 扬华素质网
+107. 西南石油大学 - 办公网
+108. 西南石油大学 - 教务处
+109. 西南石油大学 - 计算机与软件学院
+110. 深圳大学 - 研究生招生网
+111. Tianjin University 天津大学 - College of Intelligence and Computing
+112. Tianjin University 天津大学 - News
+113. Tianjin University 天津大学 - Admission Office of Graduate
+114. 同济大学 - 本科生院通知公告
+115. 同济大学 - 研究生院通知公告
+116. 同济大学 - 经济与管理学院通知
+117. 同济大学 - 研究生招生网通知公告
+118. 清华大学 - 图书馆资源动态
+119. 中国科学院大学 - 人工智能学院
+120. 电子科技大学 - 研究生院
+121. 电子科技大学 - 教务处
+122. 电子科技大学 - 新闻中心
+123. 中国石油大学（华东） - 教务处
+124. 中国石油大学（华东） - 主页
+125. 中国石油大学（华东） - 研究生院通知公告
+126. 北京科技大学 - 研究生院
+127. 中国科学技术大学 - 研究生院
+128. 中国科学技术大学 - 官网通知公告
+129. 中国科学技术大学 - 教务处通知新闻
+130. 中国科学技术大学 - 数学科学学院
+131. 中国科学技术大学 - 信息科学技术学院
+132. 武汉大学 - 计算机学院公告
+133. 武汉大学 - 研究生院
+134. 武汉大学 - 新闻网
+135. 西安财经大学 - 教务处
+136. 西安电子科技大学 - 计算机科学与技术学院
+137. 西安电子科技大学 - 研究生院/卓越工程师学院
+138. 西安电子科技大学 - 教务处
+139. 西安交通大学 - 教务处
+140. 西安交通大学 - 电气学院通知
+141. 西安交通大学 - 研究生院通知公告
+142. 西安交通大学 - 就业创业中心
+143. 西安交通大学 - 研究生招生信息网
+144. 浙江中医药大学 - 教务处
+145. 浙江大学 - 就业服务平台
+146. 浙江大学 - 控制学院通知
+147. 浙江大学 - 软件学院
+148. 浙江大学 - 软件学院
+149. 浙江大学 - 研究生院
+150. 中南财经政法大学 - 通知公告
 
 
 📁 Category: 编程 (programming.opml) - Count: 132
 ----------------------------------------
-001. bestblogs.dev - 文章列表
-002. bestblogs.dev - 精选推送
-003. Bitbucket - Commits
-004. chlinlearn 的技术博客 - 值得一读技术博客
-005. SYCL - Feeds
-006. A List Apart - Home Feed
-007. A List Apart - Topics
-008. 编程导航 - 帖子
-009. HackMD - Profile
-010. SecWiki - 安全维基 - 最新周刊
-011. 前端早早聊 - 文章
-012. Bitmovin - Blog
-013. Cloudflare Status - Status
-014. 当当开放平台 - 公告
-015. 得物 - 平台公告
-016. 抖店开放平台 - 平台公告
-017. 蓝桥云课 - 全站发布的课程
-018. Manus - Blog
-019. 30 Seconds of code - Category and Subcategory
-020. 30 Seconds of code - New & Popular Snippets
-021. 51CTO - 推荐
-022. 极术社区 - 频道、专栏、用户
-023. 阿里云 - 公告
-024. 阿里云 - 数据库内核月报
-025. 阿里云 - 开发者社区 - 主题
-026. 安全客 - 分类订阅
-027. AtCoder - Contests Archive
-028. AtCoder - Posts
-029. Augment Code - Blog
-030. 北京智源人工智能研究院 - 智源社区 - 活动
-031. 北京智源人工智能研究院 - 智源社区
-032. Best of JS - Monthly Rankings
-033. Bugzilla - bugs
-034. Claude - Blog
-035. CNCF - Category
-036. Cockroach Labs - Blogs
-037. Codeforces - Latest contests
-038. Codeforces - Recent actions
-039. cognition - Blog
-040. Cybercrime Magazine - News
-041. dbaplus社群 - 最新文章
-042. DeepLearning.AI - The Batch
-043. DEV Community - Trending Guides
-044. DEV Community - Top Posts
-045. Devtrium - Official Blogs
+001. 30 Seconds of code - Category and Subcategory
+002. 30 Seconds of code - New & Popular Snippets
+003. 51CTO - 推荐
+004. 极术社区 - 频道、专栏、用户
+005. A List Apart - Home Feed
+006. A List Apart - Topics
+007. 阿里云 - 数据库内核月报
+008. 阿里云 - 开发者社区 - 主题
+009. 阿里云 - 公告
+010. 安全客 - 分类订阅
+011. Anthropic - Engineering
+012. Anthropic - News
+013. Anthropic - Frontier Red Team
+014. Anthropic - Research
+015. AtCoder - Contests Archive
+016. AtCoder - Posts
+017. Augment Code - Blog
+018. 北京智源人工智能研究院 - 智源社区 - 活动
+019. 北京智源人工智能研究院 - 智源社区
+020. bestblogs.dev - 文章列表
+021. bestblogs.dev - 精选推送
+022. Best of JS - Monthly Rankings
+023. Bitbucket - Commits
+024. Bitmovin - Blog
+025. Bugzilla - bugs
+026. chlinlearn 的技术博客 - 值得一读技术博客
+027. Claude - Blog
+028. Cloudflare Status - Status
+029. CNCF - Category
+030. Cockroach Labs - Blogs
+031. 编程导航 - 帖子
+032. Codeforces - Latest contests
+033. Codeforces - Recent actions
+034. cognition - Blog
+035. CSS-Tricks - Articles
+036. CSS-Tricks - CSS Guides
+037. CSS-Tricks - Popular this month
+038. Cybercrime Magazine - News
+039. 当当开放平台 - 公告
+040. dbaplus社群 - 最新文章
+041. DeepLearning.AI - The Batch
+042. DEV Community - Trending Guides
+043. DEV Community - Top Posts
+044. Devtrium - Official Blogs
+045. 得物 - 平台公告
 046. 电子发烧友 - 文章
 047. Engineering.fyi - Tag
 048. gihyo.jp - Series
 049. Gitstar Ranking - Ranking
-050. HelloGitHub - 文章
-051. HelloGitHub - 榜单报告
+050. HackMD - Profile
+051. HelloGitHub - 文章
 052. HelloGitHub - 开源项目
-053. HelloGitHub - 月刊
-054. HITCON - 漏洞
-055. Huggingface - Community Articles
-056. Huggingface - 中文博客
-057. Huggingface - 英文博客
-058. Huggingface - Daily Papers
-059. Huggingface - Group Models
-060. InfoQ 中文 - Presentations
-061. Kiro - Blog
-062. Kong API 网关平台 - 博客最新文章
-063. LanceDB - Blog
-064. 登链社区 - 文章
-065. LeetCode - Articles
-066. 连享会 - 精彩资讯
-067. 美团 - 技术团队博客
-068. Meta - AI Blog
-069. 墨天轮 - 合辑
-070. ModelScope 魔搭社区 - 研习社
-071. ModelScope 魔搭社区 - 数据集
-072. ModelScope 魔搭社区 - 模型库
-073. ModelScope 魔搭社区 - 创空间
-074. ModelScope 魔搭社区 - DevPress 官方社区
-075. MySQL - Release Notes
-076. Node.js - News
-077. NOSEC 安全讯息平台 - Posts
-078. Ollama - Blog
-079. Ollama - Models
-080. 开源中国 - 资讯
-081. 开源中国 - 活动
-082. oshwhub 立创开源硬件平台 - 开源广场
-083. Quicker - 讨论区
-084. Quicker - 动作分享
-085. Raspberry Pi - Official Magazine
-086. Reactiflux - Transcripts
-087. Rock the JVM - Article
-088. Rust 语言中文社区 - 招聘
-089. Rust 语言中文社区 - 新闻/聚合
-090. 安全内参 - 作者
-091. 安全内参 - 分类
-092. SegmentFault - 博客
-093. SegmentFault - 频道
-094. Smashing Magazine - Category
-095. 淘宝网 - 数据库内核月报
-096. ThoughtWorks - Inside Blog
-097. TiDB 社区 - 专栏分类
-098. Transformer Circuits - Articles
-099. Visual Studio - Code Blog
-100. Warp - Blog
-101. 微信小程序 - 公众平台系统公告栏目
-102. Windsurf - Blog
-103. Windsurf - Changelog
-104. Zed - Blog
-105. Anthropic - Engineering
-106. Anthropic - News
-107. Anthropic - Frontier Red Team
-108. Anthropic - Research
-109. CSS-Tricks - Articles
-110. CSS-Tricks - CSS Guides
-111. CSS-Tricks - Popular this month
-112. Josh W Comeau - Articles and Tutorials
-113. Josh W Comeau - Popular Content
-114. 掘金 - 小册
-115. 掘金 - AI 编程
-116. 掘金 - 分类
-117. 掘金 - 单个收藏夹
-118. 掘金 - 收藏集
-119. 掘金 - 专栏
-120. 掘金 - 沸点
-121. 掘金 - 标签
-122. 掘金 - 热门
-123. 洛谷 - 比赛列表
-124. OpenAI - Cookbook
-125. OpenAI - News
-126. OpenAI - Research
-127. Go 语言中文网 - 板块
-128. Go 语言中文网 - 招聘
-129. Go 语言中文网 - 周刊
-130. TailwindCSS - Blog
-131. web.dev - Articles
-132. web.dev - Blog
+053. HelloGitHub - 榜单报告
+054. HelloGitHub - 月刊
+055. HITCON - 漏洞
+056. Huggingface - Community Articles
+057. Huggingface - 中文博客
+058. Huggingface - 英文博客
+059. Huggingface - Daily Papers
+060. Huggingface - Group Models
+061. InfoQ 中文 - Presentations
+062. 抖店开放平台 - 平台公告
+063. Josh W Comeau - Articles and Tutorials
+064. Josh W Comeau - Popular Content
+065. 掘金 - AI 编程
+066. 掘金 - 小册
+067. 掘金 - 分类
+068. 掘金 - 单个收藏夹
+069. 掘金 - 收藏集
+070. 掘金 - 专栏
+071. 掘金 - 沸点
+072. 掘金 - 标签
+073. 掘金 - 热门
+074. Kiro - Blog
+075. Kong API 网关平台 - 博客最新文章
+076. LanceDB - Blog
+077. 蓝桥云课 - 全站发布的课程
+078. 登链社区 - 文章
+079. LeetCode - Articles
+080. 连享会 - 精彩资讯
+081. 洛谷 - 比赛列表
+082. Manus - Blog
+083. 美团 - 技术团队博客
+084. Meta - AI Blog
+085. 墨天轮 - 合辑
+086. ModelScope 魔搭社区 - DevPress 官方社区
+087. ModelScope 魔搭社区 - 数据集
+088. ModelScope 魔搭社区 - 研习社
+089. ModelScope 魔搭社区 - 模型库
+090. ModelScope 魔搭社区 - 创空间
+091. MySQL - Release Notes
+092. Node.js - News
+093. NOSEC 安全讯息平台 - Posts
+094. Ollama - Blog
+095. Ollama - Models
+096. OpenAI - Cookbook
+097. OpenAI - News
+098. OpenAI - Research
+099. 开源中国 - 活动
+100. 开源中国 - 资讯
+101. oshwhub 立创开源硬件平台 - 开源广场
+102. Quicker - 讨论区
+103. Quicker - 动作分享
+104. Raspberry Pi - Official Magazine
+105. Reactiflux - Transcripts
+106. Rock the JVM - Article
+107. Rust 语言中文社区 - 招聘
+108. Rust 语言中文社区 - 新闻/聚合
+109. SecWiki - 安全维基 - 最新周刊
+110. 安全内参 - 作者
+111. 安全内参 - 分类
+112. SegmentFault - 博客
+113. SegmentFault - 频道
+114. Smashing Magazine - Category
+115. Go 语言中文网 - 板块
+116. Go 语言中文网 - 招聘
+117. Go 语言中文网 - 周刊
+118. SYCL - Feeds
+119. TailwindCSS - Blog
+120. 淘宝网 - 数据库内核月报
+121. ThoughtWorks - Inside Blog
+122. TiDB 社区 - 专栏分类
+123. Transformer Circuits - Articles
+124. Visual Studio - Code Blog
+125. Warp - Blog
+126. web.dev - Articles
+127. web.dev - Blog
+128. 微信小程序 - 公众平台系统公告栏目
+129. Windsurf - Blog
+130. Windsurf - Changelog
+131. 前端早早聊 - 文章
+132. Zed - Blog
 
 
 📁 Category: 社交媒体 (social-media.opml) - Count: 113
 ----------------------------------------
-001. Instagram - User Profile - Picnob.info
-002. Follow - User subscriptions
-003. RSS3 - Account Activities
-004. 知识星球 - 星球
-005. Crossbell - Feeds of following
-006. Crossbell - Notes of character
-007. Crossbell - Notes
-008. Crossbell - Notes of source
-009. Farcaster - Farcaster User
-010. mixi2 - コミュニティ
-011. SmartLink - Posts
-012. GETTR - User timeline
-013. Keep - 运动日记
-014. 快手 - Profile
-015. Fediverse - Timeline
-016. Lemmy - Community
-017. Locals - Content Feed
-018. Bluesky (bsky) - Keywords
-019. Bluesky (bsky) - Feeds
-020. Bluesky (bsky) - Post
-021. Daily.dev - Most Discussed
-022. Daily.dev - Popular
-023. Daily.dev - Most upvoted
-024. Discord - Channel Messages
-025. Discord - Guild Search
-026. fanbox - Creator
-027. Fansly - User Timeline
-028. Fansly - Hashtag
-029. Mastodon - User timeline (by account ID)
-030. Mastodon - User timeline
-031. Mastodon - Hashtag timeline
-032. Mastodon - Instance timeline (local)
-033. Mastodon - Instance timeline (federated)
-034. Misskey - Featured Notes
-035. Misskey - Home Timeline
-036. Misskey - User timeline
-037. CrushNinja - 匿名投稿頁面
-038. 抖音直播 - 博主
-039. 简书 - 专题
-040. 简书 - 首页
-041. 简书 - 作者
-042. Letterboxd - User Watchlist
-043. Lofter - User
-044. Lofter - Collection
-045. Lofter - Tag
-046. Instagram - User Profile - Picnob
-047. TikTok - User Profile - Picuki
-048. Rattibha - User Threads
-049. Telegram - Sticker Pack
-050. Telegram - Channel
-051. Threads - User timeline
-052. TikTok - Live
-053. Vimeo - User Profile
-054. Vimeo - Category
-055. 哔哩哔哩 bilibili - 专栏文集
-056. 哔哩哔哩 bilibili - 入站必刷
-057. 哔哩哔哩 bilibili - 视频选集列表
-058. 哔哩哔哩 bilibili - 分区视频排行榜
-059. 哔哩哔哩 bilibili - 分区视频
-060. 哔哩哔哩 bilibili - 综合热门
-061. 哔哩哔哩 bilibili - 热搜
-062. 哔哩哔哩 bilibili - B 站每周必看
-063. Cara - Likes
-064. Cara - Portfolio
-065. Cara - Timeline
-066. 豆瓣 - 新书速递
-067. 豆瓣 - 热门图书排行
-068. 豆瓣 - 频道书影音
-069. 豆瓣 - 热门同城活动
-070. 豆瓣 - 电影即将上映
-071. 豆瓣 - 浏览发现
-072. 豆瓣 - 一周口碑榜
-073. 豆瓣 - 即将播出的剧集
-074. 豆瓣 - 商务印书馆新书速递
-075. 豆瓣 - 浏览发现分栏目
-076. 豆瓣 - 即将上映的电影
-077. 豆瓣 - 最新增加的音乐
-078. 豆瓣 - 正在上映的电影
-079. 豆瓣 - 北美票房榜
-080. 豆瓣 - 话题
-081. Furaffinity - Status
-082. Furaffinity - Gallery
-083. Furaffinity - Browse
-084. Furaffinity - Home
-085. 即刻 - 圈子
-086. 即刻 - 圈子 - 纯文字
-087. LinkedIn - Company Posts
-088. LinkedIn - Jobs
-089. Plurk - User
-090. Plurk - Anonymous
-091. Plurk - Hotlinks
-092. Plurk - Plurk News
-093. Plurk - Search
-094. Plurk - Top
-095. 方格子 - 出版專題
-096. 微博 - 热搜榜
-097. 知乎 - xhu- 专栏
-098. 知乎 - 话题
-099. 知乎 - 专栏
-100. pixiv - User Bookmark
-101. pixiv - Following timeline
-102. pixiv - Rankings
-103. pixiv - Keyword
-104. pixiv - User Activity
-105. pixiv - Novel Series
-106. pixiv - User Novels
-107. X (Twitter) - Home latest timeline
-108. X (Twitter) - Home timeline
-109. X (Twitter) - Keyword
-110. X (Twitter) - User likes
-111. X (Twitter) - List timeline
-112. X (Twitter) - User media
-113. X (Twitter) - User timeline
+001. 哔哩哔哩 bilibili - 入站必刷
+002. 哔哩哔哩 bilibili - 热搜
+003. 哔哩哔哩 bilibili - 视频选集列表
+004. 哔哩哔哩 bilibili - 分区视频排行榜
+005. 哔哩哔哩 bilibili - 分区视频
+006. 哔哩哔哩 bilibili - 综合热门
+007. 哔哩哔哩 bilibili - 专栏文集
+008. 哔哩哔哩 bilibili - B 站每周必看
+009. Bluesky (bsky) - Feeds
+010. Bluesky (bsky) - Keywords
+011. Bluesky (bsky) - Post
+012. Cara - Likes
+013. Cara - Portfolio
+014. Cara - Timeline
+015. Crossbell - Feeds of following
+016. Crossbell - Notes of character
+017. Crossbell - Notes
+018. Crossbell - Notes of source
+019. CrushNinja - 匿名投稿頁面
+020. Daily.dev - Most Discussed
+021. Daily.dev - Popular
+022. Daily.dev - Most upvoted
+023. Discord - Channel Messages
+024. Discord - Guild Search
+025. 豆瓣 - 新书速递
+026. 豆瓣 - 热门图书排行
+027. 豆瓣 - 频道书影音
+028. 豆瓣 - 商务印书馆新书速递
+029. 豆瓣 - 热门同城活动
+030. 豆瓣 - 电影即将上映
+031. 豆瓣 - 浏览发现分栏目
+032. 豆瓣 - 浏览发现
+033. 豆瓣 - 即将上映的电影
+034. 豆瓣 - 最新增加的音乐
+035. 豆瓣 - 正在上映的电影
+036. 豆瓣 - 话题
+037. 豆瓣 - 北美票房榜
+038. 豆瓣 - 一周口碑榜
+039. 豆瓣 - 即将播出的剧集
+040. 抖音直播 - 博主
+041. fanbox - Creator
+042. Fansly - User Timeline
+043. Fansly - Hashtag
+044. Farcaster - Farcaster User
+045. Fediverse - Timeline
+046. Follow - User subscriptions
+047. Furaffinity - Gallery
+048. Furaffinity - Browse
+049. Furaffinity - Home
+050. Furaffinity - Status
+051. GETTR - User timeline
+052. 简书 - 专题
+053. 简书 - 首页
+054. 简书 - 作者
+055. 即刻 - 圈子 - 纯文字
+056. 即刻 - 圈子
+057. Keep - 运动日记
+058. 快手 - Profile
+059. Lemmy - Community
+060. Letterboxd - User Watchlist
+061. LinkedIn - Jobs
+062. LinkedIn - Company Posts
+063. Locals - Content Feed
+064. Lofter - Collection
+065. Lofter - Tag
+066. Lofter - User
+067. Mastodon - User timeline (by account ID)
+068. Mastodon - User timeline
+069. Mastodon - Hashtag timeline
+070. Mastodon - Instance timeline (local)
+071. Mastodon - Instance timeline (federated)
+072. Misskey - Featured Notes
+073. Misskey - Home Timeline
+074. Misskey - User timeline
+075. mixi2 - コミュニティ
+076. Instagram - User Profile - Picnob
+077. Instagram - User Profile - Picnob.info
+078. TikTok - User Profile - Picuki
+079. pixiv - User Bookmark
+080. pixiv - Following timeline
+081. pixiv - Novel Series
+082. pixiv - User Novels
+083. pixiv - Rankings
+084. pixiv - Keyword
+085. pixiv - User Activity
+086. Plurk - Anonymous
+087. Plurk - Hotlinks
+088. Plurk - Plurk News
+089. Plurk - Search
+090. Plurk - Top
+091. Plurk - User
+092. Rattibha - User Threads
+093. RSS3 - Account Activities
+094. SmartLink - Posts
+095. Telegram - Channel
+096. Telegram - Sticker Pack
+097. Threads - User timeline
+098. TikTok - Live
+099. X (Twitter) - Home latest timeline
+100. X (Twitter) - Home timeline
+101. X (Twitter) - Keyword
+102. X (Twitter) - User likes
+103. X (Twitter) - List timeline
+104. X (Twitter) - User media
+105. X (Twitter) - User timeline
+106. Vimeo - Category
+107. Vimeo - User Profile
+108. 方格子 - 出版專題
+109. 微博 - 热搜榜
+110. 知乎 - 话题
+111. 知乎 - xhu- 专栏
+112. 知乎 - 专栏
+113. 知识星球 - 星球
 
 
 📁 Category: 游戏 (game.opml) - Count: 98
 ----------------------------------------
 001. 网易公开课 - 用户发帖
-002. Blue Archive - News
-003. 二柄 APP - 新闻
-004. JUMP - 游戏折扣
-005. Modrinth - Project versions
-006. Epic Games Store - Free games
-007. Fortnite - News
-008. GameKee | 游戏百科攻略 - 游戏情报
-009. 少女前线 - 情报局
-010. HoYoLAB - Official Announcement
-011. 完美世界电竞 - 资讯列表
-012. 小黑盒 - 游戏折扣
-013. 小黑盒 - 喜加一
-014. 小黑盒 - 游戏新闻
-015. 小黑盒 - 用户动态
-016. 4Gamers - 标签
-017. 4Gamers - 主題
-018. 米哈游 - 崩坏：星穹铁道
-019. 米哈游 - 原神
-020. 米哈游 - 绝区零
-021. 米哈游 - 米游社 - 官方公告
-022. 米哈游 - 米游社 - 用户关注
-023. 米哈游 - 米游社 - 同人榜
-024. 米哈游 - 米游社 - 用户帖子
-025. 游戏星辰 - 游戏星辰
-026. 3DMGame - 新闻中心
-027. 3k-Switch游戏库 - 3k-Switch游戏库
-028. 5EPLAY - 新闻列表
-029. A9VG 电玩部落 - 新闻
-030. 游侠网 - 资讯
-031. 游侠网 - 大侠号
-032. ALICESOFT - ニュース
-033. Blizzard - 暴雪游戏国服新闻
-034. Blizzard - News
-035. 触乐 - 分类
-036. Counter Strike - News
-037. DevolverDigital - Official Blogs
-038. EA Games - APEX Legends 官网资讯
-039. F95zone - Post
-040. F95zone - Thread
-041. ファミ通 - Category
-042. FINAL FANTASY XIV - 最终幻想 14 国服
-043. GameApps.hk 香港手机游戏网 - 最新消息
-044. 遊戲基地 Gamebase - 新聞
-045. 全球游戏交流中心 - 文章
-046. 鹰角网络 - 回归线
-047. 鹰角网络 - 明日方舟 - 游戏公告与新闻
-048. imop - 全部消息
-049. indienova 独立游戏 - 文章
-050. indienova 独立游戏 - 专题
-051. indienova 独立游戏 - 会员开发游戏库
-052. itch.io - Developer Logs
-053. 其乐 - 论坛
-054. KISS - ブログ
-055. 库洛游戏 | Kuro Games - 鸣潮 — 游戏公告、新闻与活动
-056. League of Legends - Patch Notes
-057. Liquipedia - Counter-Strike Team Match Results
-058. MC百科 - 最新MOD
-059. Minecraft - Java Blocked Servers
-060. Minecraft - Java Runtimes
-061. Minecraft - Java Game Update
-062. osu! - Latest Ranked Beatmap
-063. PRINCESS CONNECT! Re Dive プリンセスコネクト！Re Dive - 最新公告
-064. PSN 中文站 - 游戏
-065. PSN 中文站 - 节点
-066. PSN 中文站 - 数折
-067. PSN 中文站 - 闲游
-068. SEGA - maimai DX Japanese Ver. News
-069. SEGA - 世界计划 多彩舞台 ｜ ProjectSekai ｜ プロセカ
-070. 腾讯 - 新闻中心
-071. 电玩巴士 TGBUS - 文章列表
-072. War Thunder - News
-073. World of Warships - Development Blog
-074. 盒心光环 - 资讯
-075. 游讯网 - 资讯
-076. 游戏打折情报 - 游戏折扣
-077. 游戏日报 - 分类
-078. GamerSky - 娱乐
-079. GamerSky - 资讯
-080. GamerSky - 评测
-081. 旅法师营地 - 首页
-082. Nintendo - News（Hong Kong only）
-083. Nintendo - Switch System Update（Japan）
-084. Nintendo - 首页资讯（中国）
-085. 腾讯网 - 英雄联盟新闻
-086. Steam - News
-087. Steam - Latest Curator Reviews
-088. Steam - Store Search
-089. Steam - Sharefile Changelog
-090. Steam - Community Workshop Search
-091. 机核网 - 文章
-092. 机核网 - 分类
-093. 机核网 - 专题
-094. 机核网 - 资讯
-095. 机核网 - 标签
-096. 机核网 - 视频
-097. TapTap - 游戏论坛
-098. TapTap - 游戏更新
+002. 游戏星辰 - 游戏星辰
+003. 3DMGame - 新闻中心
+004. 3k-Switch游戏库 - 3k-Switch游戏库
+005. 4Gamers - 标签
+006. 4Gamers - 主題
+007. 5EPLAY - 新闻列表
+008. A9VG 电玩部落 - 新闻
+009. 游侠网 - 资讯
+010. 游侠网 - 大侠号
+011. ALICESOFT - ニュース
+012. Blizzard - 暴雪游戏国服新闻
+013. Blizzard - News
+014. Blue Archive - News
+015. 触乐 - 分类
+016. Counter Strike - News
+017. DevolverDigital - Official Blogs
+018. 二柄 APP - 新闻
+019. EA Games - APEX Legends 官网资讯
+020. Epic Games Store - Free games
+021. F95zone - Post
+022. F95zone - Thread
+023. ファミ通 - Category
+024. FINAL FANTASY XIV - 最终幻想 14 国服
+025. Fortnite - News
+026. GameApps.hk 香港手机游戏网 - 最新消息
+027. 遊戲基地 Gamebase - 新聞
+028. GameKee | 游戏百科攻略 - 游戏情报
+029. 全球游戏交流中心 - 文章
+030. GamerSky - 娱乐
+031. GamerSky - 资讯
+032. GamerSky - 评测
+033. 机核网 - 文章
+034. 机核网 - 分类
+035. 机核网 - 专题
+036. 机核网 - 资讯
+037. 机核网 - 标签
+038. 机核网 - 视频
+039. 少女前线 - 情报局
+040. HoYoLAB - Official Announcement
+041. 鹰角网络 - 回归线
+042. 鹰角网络 - 明日方舟 - 游戏公告与新闻
+043. imop - 全部消息
+044. indienova 独立游戏 - 文章
+045. indienova 独立游戏 - 专题
+046. indienova 独立游戏 - 会员开发游戏库
+047. itch.io - Developer Logs
+048. JUMP - 游戏折扣
+049. 其乐 - 论坛
+050. KISS - ブログ
+051. 库洛游戏 | Kuro Games - 鸣潮 — 游戏公告、新闻与活动
+052. League of Legends - Patch Notes
+053. 旅法师营地 - 首页
+054. Liquipedia - Counter-Strike Team Match Results
+055. MC百科 - 最新MOD
+056. 米哈游 - 米游社 - 用户关注
+057. 米哈游 - 米游社 - 同人榜
+058. 米哈游 - 米游社 - 官方公告
+059. 米哈游 - 米游社 - 用户帖子
+060. 米哈游 - 崩坏：星穹铁道
+061. 米哈游 - 原神
+062. 米哈游 - 绝区零
+063. Minecraft - Java Blocked Servers
+064. Minecraft - Java Runtimes
+065. Minecraft - Java Game Update
+066. Modrinth - Project versions
+067. Nintendo - 首页资讯（中国）
+068. Nintendo - News（Hong Kong only）
+069. Nintendo - Switch System Update（Japan）
+070. osu! - Latest Ranked Beatmap
+071. PRINCESS CONNECT! Re Dive プリンセスコネクト！Re Dive - 最新公告
+072. PSN 中文站 - 游戏
+073. PSN 中文站 - 节点
+074. PSN 中文站 - 数折
+075. PSN 中文站 - 闲游
+076. 腾讯网 - 英雄联盟新闻
+077. SEGA - maimai DX Japanese Ver. News
+078. SEGA - 世界计划 多彩舞台 ｜ ProjectSekai ｜ プロセカ
+079. Steam - Latest Curator Reviews
+080. Steam - News
+081. Steam - Store Search
+082. Steam - Sharefile Changelog
+083. Steam - Community Workshop Search
+084. TapTap - 游戏更新
+085. TapTap - 游戏论坛
+086. 腾讯 - 新闻中心
+087. 电玩巴士 TGBUS - 文章列表
+088. War Thunder - News
+089. 完美世界电竞 - 资讯列表
+090. World of Warships - Development Blog
+091. 盒心光环 - 资讯
+092. 小黑盒 - 喜加一
+093. 小黑盒 - 游戏折扣
+094. 小黑盒 - 游戏新闻
+095. 小黑盒 - 用户动态
+096. 游讯网 - 资讯
+097. 游戏打折情报 - 游戏折扣
+098. 游戏日报 - 分类
 
 
 📁 Category: Multimedia (multimedia.opml) - Count: 98
 ----------------------------------------
-001. 网易公开课 - 用户歌单
-002. 网易公开课 - 用户听歌排行
-003. 网易公开课 - 歌手歌曲
-004. 网易公开课 - 歌手专辑
-005. 网易公开课 - 电台节目
-006. 网易公开课 - 歌单歌曲
+001. 网易公开课 - 歌手歌曲
+002. 网易公开课 - 歌手专辑
+003. 网易公开课 - 电台节目
+004. 网易公开课 - 歌单歌曲
+005. 网易公开课 - 用户歌单
+006. 网易公开课 - 用户听歌排行
 007. 2048 核基地 - 论坛
-008. 阿里云盘 - 文件列表
-009. 猫眼电影 - 实时票房榜
-010. 猫眼电影 - 正在热映 - 完整版
-011. 猫眼电影 - 正在热映
-012. Spotify - Artist Albums
-013. Spotify - Personal Top Artists
-014. Spotify - Playlist
-015. Spotify - Personal Saved Tracks
-016. Spotify - Show/Podcasts
-017. Spotify - Personal Top Tracks
-018. 阿基米德 FM - 播客
-019. ASMR Online - 最新收录
-020. CNTV - 栏目
-021. 通用影视采集站视频采集接口路由 - 最新资源
-022. ManyVids - Creator Videos
-023. Mixcloud - User
-024. 西瓜视频 - 用户视频投稿
-025. 蜻蜓 FM - 专辑
-026. 蜻蜓 FM - 播客
-027. SoundOn - Podcast
-028. The Movie Database - Collection
-029. The Movie Database - TV Show Seasons
-030. The Movie Database - Sheet
-031. The Movie Database - Trending
-032. 听听 FM - 节目
-033. 喜马拉雅 - 专辑
-034. FANTUBE - User Posts
-035. JavTrailers - Casts
-036. JavTrailers - Categories
-037. JavTrailers - Studios
-038. myfans - User Posts
-039. Niconico - User Videos
-040. 云听 - 专辑
-041. 云听 - 直播
-042. 0xxx.ws - Source
-043. 7mmtv - Category
-044. 91porn - Hot Video Today
-045. Apple - 播客
-046. BFL AI - Announcements
-047. BT影视 - BTBTLA | 最近更新
-048. 电影天堂 - 分类
-049. 追新番 - 最近更新
-050. IMDb - Charts
-051. 爱奇艺 - 剧集
-052. JavBus - Works
-053. Javtiful - Actress
-054. Javtiful - Channel
-055. MissAV - 最近更新
-056. musify - Latest
-057. Nyaa - Search Result
-058. 欧乐影院 - 视频
-059. 欧乐影院 - 最新视频
-060. Podwise - Collections
-061. PornHub - Category
-062. PornHub - Keyword Search
-063. PornHub - Video List
-064. PornHub - Model
-065. PornHub - Pornstar
-066. PornHub - Users
-067. SpankBang - New Porn Videos
-068. 故事 FM - 播客
-069. 草榴社区 - 分区帖子
-070. 草榴社区 - 帖子跟踪
-071. U3C3 - Search
-072. 小宇宙 - 播客
-073. 人人影视 - 影视资讯
-074. 人人影视 - 今日播出
-075. FIX 字幕侠 - 分类
-076. BT 之家 1LOU 站 - 通用
-077. 6v 电影 - 分类
-078. 6v 电影 - 最新电影
-079. 6v 电影 - 最新电视剧
-080. Bandcamp - Weekly
-081. 不太灵影视 - 影视资源下载列表
-082. 不太灵影视 - 最新资源列表
-083. 乳首ふぇち - Category
-084. 乳首ふぇち - 最新記事
-085. 乳首ふぇち - 動画カテゴリー
-086. 乳首ふぇち - AVメーカー
-087. 乳首ふぇち - Search
-088. 乳首ふぇち - Tag
-089. Coomer - Posts
-090. JavDB - 演員
-091. JavDB - 主页
-092. JavDB - 片商
-093. JavDB - 排行榜
-094. JavDB - 搜索
-095. JavDB - 系列
-096. JavDB - 分類
-097. JavDB - 番号
-098. JAVLibrary - Best Reviews
+008. 0xxx.ws - Source
+009. BT 之家 1LOU 站 - 通用
+010. 6v 电影 - 分类
+011. 6v 电影 - 最新电影
+012. 6v 电影 - 最新电视剧
+013. 7mmtv - Category
+014. 91porn - Hot Video Today
+015. 阿基米德 FM - 播客
+016. 阿里云盘 - 文件列表
+017. Apple - 播客
+018. ASMR Online - 最新收录
+019. Bandcamp - Weekly
+020. BFL AI - Announcements
+021. 不太灵影视 - 影视资源下载列表
+022. 不太灵影视 - 最新资源列表
+023. BT影视 - BTBTLA | 最近更新
+024. 乳首ふぇち - Category
+025. 乳首ふぇち - 最新記事
+026. 乳首ふぇち - 動画カテゴリー
+027. 乳首ふぇち - AVメーカー
+028. 乳首ふぇち - Search
+029. 乳首ふぇち - Tag
+030. CNTV - 栏目
+031. Coomer - Posts
+032. 电影天堂 - 分类
+033. FANTUBE - User Posts
+034. 追新番 - 最近更新
+035. IMDb - Charts
+036. 爱奇艺 - 剧集
+037. 西瓜视频 - 用户视频投稿
+038. JavBus - Works
+039. JavDB - 演員
+040. JavDB - 主页
+041. JavDB - 片商
+042. JavDB - 排行榜
+043. JavDB - 搜索
+044. JavDB - 系列
+045. JavDB - 分類
+046. JavDB - 番号
+047. JAVLibrary - Best Reviews
+048. Javtiful - Actress
+049. Javtiful - Channel
+050. JavTrailers - Casts
+051. JavTrailers - Categories
+052. JavTrailers - Studios
+053. 通用影视采集站视频采集接口路由 - 最新资源
+054. ManyVids - Creator Videos
+055. 猫眼电影 - 实时票房榜
+056. 猫眼电影 - 正在热映 - 完整版
+057. 猫眼电影 - 正在热映
+058. MissAV - 最近更新
+059. Mixcloud - User
+060. musify - Latest
+061. myfans - User Posts
+062. Niconico - User Videos
+063. Nyaa - Search Result
+064. 欧乐影院 - 视频
+065. 欧乐影院 - 最新视频
+066. Podwise - Collections
+067. PornHub - Video List
+068. PornHub - Category
+069. PornHub - Model
+070. PornHub - Pornstar
+071. PornHub - Keyword Search
+072. PornHub - Users
+073. 蜻蜓 FM - 专辑
+074. 蜻蜓 FM - 播客
+075. 云听 - 专辑
+076. 云听 - 直播
+077. SoundOn - Podcast
+078. SpankBang - New Porn Videos
+079. Spotify - Artist Albums
+080. Spotify - Personal Top Artists
+081. Spotify - Playlist
+082. Spotify - Personal Saved Tracks
+083. Spotify - Show/Podcasts
+084. Spotify - Personal Top Tracks
+085. 故事 FM - 播客
+086. 草榴社区 - 分区帖子
+087. 草榴社区 - 帖子跟踪
+088. The Movie Database - Collection
+089. The Movie Database - TV Show Seasons
+090. The Movie Database - Sheet
+091. The Movie Database - Trending
+092. 听听 FM - 节目
+093. U3C3 - Search
+094. 小宇宙 - 播客
+095. 喜马拉雅 - 专辑
+096. 人人影视 - 影视资讯
+097. 人人影视 - 今日播出
+098. FIX 字幕侠 - 分类
 
 
 📁 Category: 金融 (finance.opml) - Count: 97
 ----------------------------------------
-001. Binance - Announcement
-002. Unusual Whales - News Feed
-003. BigQuant - 专题报告
-004. Forklog - Новости
-005. 穆迪评级 - industry
-006. Stock Edge - Daily Updates News
-007. HyperDash - Top Traders
-008. 韭研公社 - 社群
-009. 巴伦周刊中文版 - 栏目
-010. Bitget - Announcement
-011. Seeking Alpha - Summary
-012. 华尔街见闻 - 财经日历
-013. 华尔街见闻 - 实时快讯
-014. 华尔街见闻 - 最热文章
-015. 华尔街见闻 - 资讯
-016. AInvest - Latest Article
-017. Followin - Home
-018. Followin - KOL
-019. Followin - News
-020. 深潮 TechFlow - 快讯
-021. 深潮 TechFlow - 首页
-022. 21财经 - 频道
-023. Blockworks - News
-024. BullionVault - Gold News
-025. 中国货币网 - 公告
-026. 中债资信评估有限责任公司 - 中债研究
-027. 中指研究院 - 报告
-028. 财联社 - 深度
-029. 财联社 - 热门文章排行榜
-030. 财联社 - 话题
-031. Cointelegraph - News
-032. CryptoSlate - News
-033. 中证网 - 中证视频
-034. DT 财经 - 数据侠专栏
-035. DT 财经 - 数据洞察
-036. FastBull - News Flash
-037. FastBull - News
-038. finviz - News
-039. finviz - US Stock News
-040. FX Markets - Channel
-041. 和讯网 - 创投行业新闻
-042. 中央汇金投资有限责任公司 - 资讯中心
-043. 中国投资者网 - 栏目
+001. 21财经 - 频道
+002. AInvest - Latest Article
+003. 巴伦周刊中文版 - 栏目
+004. BigQuant - 专题报告
+005. Binance - Announcement
+006. Bitget - Announcement
+007. Blockworks - News
+008. Bloomberg - Authors
+009. Bloomberg - Bloomberg Site
+010. BullionVault - Gold News
+011. 中国货币网 - 公告
+012. 中债资信评估有限责任公司 - 中债研究
+013. 中指研究院 - 报告
+014. 财联社 - 深度
+015. 财联社 - 热门文章排行榜
+016. 财联社 - 话题
+017. CoinDesk - News
+018. Cointelegraph - News
+019. CryptoSlate - News
+020. 中证网 - 中证视频
+021. DT 财经 - 数据侠专栏
+022. DT 财经 - 数据洞察
+023. FastBull - News Flash
+024. FastBull - News
+025. Finology Insider - Bullets
+026. Finology Insider - Most Viewed
+027. Finology Insider - Trending Topic
+028. finviz - News
+029. finviz - US Stock News
+030. Followin - Home
+031. Followin - KOL
+032. Followin - News
+033. Forklog - Новости
+034. FX Markets - Channel
+035. 格隆汇 - 首页
+036. 格隆汇 - 最热文章
+037. 格隆汇 - 搜索关键字
+038. 格隆汇 - 主题文章
+039. 和讯网 - 创投行业新闻
+040. 中央汇金投资有限责任公司 - 资讯中心
+041. HyperDash - Top Traders
+042. 中国投资者网 - 栏目
+043. 金十数据 - 主题文章
 044. 金色财经 - 分类
 045. 金色财经 - 首页
 046. 集思录 - 分类
 047. 集思录 - 广场
 048. 集思录 - 话题
-049. JPMorgan Chase - Research Topics
-050. 金融界 - 资讯
-051. 老虎社区 - 个人主页
-052. 联合资信评估股份有限公司 - 研究报告
-053. 麦肯锡 - 洞见
-054. 华储网 - 通知
-055. 每经网 - 分类
-056. 国家金融与发展实验室 - 研究
-057. 欧易 OKX - 公告
-058. Paradigm - Writing
-059. 前瞻网 - 文章列表
-060. 前瞻网 - 排行榜
-061. S&P Global - Ratings
-062. 上海证券交易所 - 上市公司信息最新公告披露
-063. 上海证券交易所 - 监管问询
-064. 上海证券交易所 - 本所业务规则
-065. 证券时报网 - 列表
-066. 证券时报网 - 热榜
-067. 深圳证券交易所 - 创业板项目动态
-068. 深圳证券交易所 - 上市公司公告
-069. 深圳证券交易所 - 问询函件
-070. 深圳证券交易所 - 上市公司公告
-071. 深圳证券交易所 - 本所业务规则
-072. 淘股吧 - 淘股论坛
-073. TheBlock - Category
-074. 律动 BlockBeats - 新闻快讯
-075. TokenInsight - Blogs
-076. TokenInsight - Research
-077. 乌拉邦 - 频道
-078. 乌拉邦 - 最新研报
-079. 挖贝网 - 热门推荐
-080. 雪球 - 热帖
-081. 雪球 - 股票信息
-082. 雪球 - 股票评论
-083. 雪球 - 今日话题
-084. 有知有行 - 有知文章
-085. 智通财经网 - 推荐
-086. 智篆商业 - analytic
-087. Bloomberg - Authors
-088. Bloomberg - Bloomberg Site
-089. CoinDesk - News
-090. 格隆汇 - 最热文章
-091. 格隆汇 - 主题文章
-092. 格隆汇 - 首页
-093. 格隆汇 - 搜索关键字
-094. 金十数据 - 主题文章
-095. Finology Insider - Bullets
-096. Finology Insider - Most Viewed
-097. Finology Insider - Trending Topic
+049. 韭研公社 - 社群
+050. JPMorgan Chase - Research Topics
+051. 金融界 - 资讯
+052. 老虎社区 - 个人主页
+053. 联合资信评估股份有限公司 - 研究报告
+054. 麦肯锡 - 洞见
+055. 穆迪评级 - industry
+056. 华储网 - 通知
+057. 每经网 - 分类
+058. 国家金融与发展实验室 - 研究
+059. 欧易 OKX - 公告
+060. Paradigm - Writing
+061. 前瞻网 - 文章列表
+062. 前瞻网 - 排行榜
+063. Seeking Alpha - Summary
+064. S&P Global - Ratings
+065. 上海证券交易所 - 上市公司信息最新公告披露
+066. 上海证券交易所 - 监管问询
+067. 上海证券交易所 - 本所业务规则
+068. 证券时报网 - 列表
+069. 证券时报网 - 热榜
+070. Stock Edge - Daily Updates News
+071. 深圳证券交易所 - 上市公司公告
+072. 深圳证券交易所 - 问询函件
+073. 深圳证券交易所 - 上市公司公告
+074. 深圳证券交易所 - 创业板项目动态
+075. 深圳证券交易所 - 本所业务规则
+076. 淘股吧 - 淘股论坛
+077. 深潮 TechFlow - 快讯
+078. 深潮 TechFlow - 首页
+079. TheBlock - Category
+080. 律动 BlockBeats - 新闻快讯
+081. TokenInsight - Blogs
+082. TokenInsight - Research
+083. 乌拉邦 - 频道
+084. 乌拉邦 - 最新研报
+085. Unusual Whales - News Feed
+086. 挖贝网 - 热门推荐
+087. 华尔街见闻 - 财经日历
+088. 华尔街见闻 - 最热文章
+089. 华尔街见闻 - 实时快讯
+090. 华尔街见闻 - 资讯
+091. 雪球 - 热帖
+092. 雪球 - 股票评论
+093. 雪球 - 股票信息
+094. 雪球 - 今日话题
+095. 有知有行 - 有知文章
+096. 智通财经网 - 推荐
+097. 智篆商业 - analytic
 
 
 📁 Category: Anime (anime.opml) - Count: 80
 ----------------------------------------
-001. ACG17 - 全部文章
-002. IDOLY PRIDE 偶像荣耀 - News
-003. Komiic - 漫画更新
-004. THBWiki - Calendar
-005. アニメ新番組 - 當季新番
-006. 番组放送 - 开播提醒
-007. 萌番组 - Latest
-008. CnGal - 制作者 / 游戏新闻
-009. CnGal - 每周速报
-010. 风之动漫 - 在线漫画
-011. iwara - User
-012. iwara - User Subscriptions
-013. nhentai - Filter
-014. nhentai - Advanced Search
-015. Skebetter - Illust
-016. Skebetter - Hot
-017. Skebetter - Manga
-018. VCB-Studio - 分类文章
-019. 再漫画 - 漫画更新
-020. 再漫画 - 最近更新
-021. MangaDex - MDList Feed
-022. 幻之羁绊动漫网 - 资讯
-023. AcFun - 番剧
-024. AcFun - 文章
-025. AcFun - 用户投稿
-026. AGE 动漫 - 番剧详情
-027. AGE 动漫 - 最近更新
-028. 巴卡漫画 - 漫画更新
-029. 包子漫画 - 订阅漫画
-030. COLAMANGA - Manga
-031. コラボカフェ - 全部文章
-032. Comicat - 搜索关键词
-033. 拷贝漫画 - 漫画更新
-034. 动漫之家 - 新闻站
-035. Doraemon Channel - Article
-036. Dorohedoro - News
-037. Eventernote - 声优活动及演唱会
-038. 漫小肆韓漫 - 漫画更新
-039. Gogoanimehd - Recent Releases
-040. Hanime1 - 每月新番
-041. Hanime1 - 搜索结果
-042. アイドルマスター THE IDOLM@STER - ニュース News
-043. 来漫画 - 漫画列表
-044. Love Live! Official Website - News
-045. 円谷ステーション - ニュース
-046. 看漫画 - 漫画更新
-047. NTR BLOG（寝取られブログ） - Articles
-048. 俺の 3D エロ動画 (oreno3d) - Author Search
-049. pixivision - Category
-050. QooApp - News
-051. Rawkuma - Manga
-052. とらのあな - Category
-053. X 漫画 - 最新动态
-054. 月幕 Galgame - 文章
-055. 月幕 Galgame - 本月新作
-056. 禁漫天堂 - 文庫
-057. 禁漫天堂 - 专辑
-058. 禁漫天堂 - 成人 A 漫
-059. 禁漫天堂 - 搜索
-060. Bangumi 番组计划 - 放送列表
-061. Bangumi 番组计划 - 小组话题
-062. Bangumi 番组计划 - 成员关注榜
-063. Bangumi 番组计划 - 现实人物的新作品
-064. Bangumi 番组计划 - 用户日志
-065. Bangumi 番组计划 - 条目的通用路由格式
-066. DLsite - Discounted Works
-067. DLsite - Ci-en Creators' Article
-068. DLsite - Current Release
-069. 巴哈姆特電玩資訊站 - 動畫瘋 - 動畫
-070. 巴哈姆特電玩資訊站 - 動畫瘋 - 最後更新
-071. 巴哈姆特電玩資訊站 - GNN 新聞
-072. 巴哈姆特電玩資訊站 - 本板推薦
-073. Hpoi 手办维基 - 热门推荐
-074. Hpoi 手办维基 - 情报
-075. Hpoi 手办维基 - 用户动态
-076. Hpoi 手办维基 - 所有周边
-077. Hpoi 手办维基 - 角色周边
-078. Hpoi 手办维基 - 作品周边
-079. Kemono - Posts
-080. 腾讯网 - 排行榜
+001. 幻之羁绊动漫网 - 资讯
+002. 禁漫天堂 - 专辑
+003. 禁漫天堂 - 文庫
+004. 禁漫天堂 - 成人 A 漫
+005. 禁漫天堂 - 搜索
+006. AcFun - 文章
+007. AcFun - 番剧
+008. AcFun - 用户投稿
+009. ACG17 - 全部文章
+010. AGE 动漫 - 番剧详情
+011. AGE 动漫 - 最近更新
+012. 巴卡漫画 - 漫画更新
+013. 萌番组 - Latest
+014. アニメ新番組 - 當季新番
+015. Bangumi 番组计划 - 放送列表
+016. Bangumi 番组计划 - 小组话题
+017. Bangumi 番组计划 - 成员关注榜
+018. Bangumi 番组计划 - 现实人物的新作品
+019. Bangumi 番组计划 - 条目的通用路由格式
+020. Bangumi 番组计划 - 用户日志
+021. 包子漫画 - 订阅漫画
+022. 番组放送 - 开播提醒
+023. CnGal - 制作者 / 游戏新闻
+024. CnGal - 每周速报
+025. COLAMANGA - Manga
+026. コラボカフェ - 全部文章
+027. Comicat - 搜索关键词
+028. 拷贝漫画 - 漫画更新
+029. DLsite - Discounted Works
+030. DLsite - Ci-en Creators' Article
+031. DLsite - Current Release
+032. 动漫之家 - 新闻站
+033. Doraemon Channel - Article
+034. Dorohedoro - News
+035. Eventernote - 声优活动及演唱会
+036. 风之动漫 - 在线漫画
+037. 漫小肆韓漫 - 漫画更新
+038. 巴哈姆特電玩資訊站 - 動畫瘋 - 動畫
+039. 巴哈姆特電玩資訊站 - 動畫瘋 - 最後更新
+040. 巴哈姆特電玩資訊站 - GNN 新聞
+041. 巴哈姆特電玩資訊站 - 本板推薦
+042. Gogoanimehd - Recent Releases
+043. Hanime1 - 每月新番
+044. Hanime1 - 搜索结果
+045. Hpoi 手办维基 - 所有周边
+046. Hpoi 手办维基 - 热门推荐
+047. Hpoi 手办维基 - 角色周边
+048. Hpoi 手办维基 - 情报
+049. Hpoi 手办维基 - 用户动态
+050. Hpoi 手办维基 - 作品周边
+051. アイドルマスター THE IDOLM@STER - ニュース News
+052. IDOLY PRIDE 偶像荣耀 - News
+053. iwara - User
+054. iwara - User Subscriptions
+055. Kemono - Posts
+056. Komiic - 漫画更新
+057. 来漫画 - 漫画列表
+058. Love Live! Official Website - News
+059. 円谷ステーション - ニュース
+060. MangaDex - MDList Feed
+061. 看漫画 - 漫画更新
+062. nhentai - Filter
+063. nhentai - Advanced Search
+064. NTR BLOG（寝取られブログ） - Articles
+065. 俺の 3D エロ動画 (oreno3d) - Author Search
+066. pixivision - Category
+067. QooApp - News
+068. 腾讯网 - 排行榜
+069. Rawkuma - Manga
+070. Skebetter - Illust
+071. Skebetter - Hot
+072. Skebetter - Manga
+073. THBWiki - Calendar
+074. とらのあな - Category
+075. VCB-Studio - 分类文章
+076. X 漫画 - 最新动态
+077. 月幕 Galgame - 文章
+078. 月幕 Galgame - 本月新作
+079. 再漫画 - 漫画更新
+080. 再漫画 - 最近更新
 
 
 📁 Category: 博客 (blog.opml) - Count: 79
 ----------------------------------------
-001. FreeBuf - 文章
-002. 英語之家 - 首頁
-003. Hudson River Trading - Tech Blog
-004. Immich - Cursed Knowledge
-005. Oct0pu5 blog - Oct的小破站
-006. Backlinko - Blog
+001. AI 博客 - 归档-全部文章
+002. Apache - APISIX 博客
+003. 支流科技 - 博客
+004. APNIC - Blog
+005. Backlinko - Blog
+006. 宝玉 - Blog
 007. BaseLang - Blog
-008. Delta Lake - Blogs
-009. 子方有料 - 最新文章
-010. James Clear - Book Summaries
-011. James Clear - Great Speeches
-012. James Clear - Quotes
-013. James Clear - 3-2-1 Newsletter
-014. 土猛的员外 - 文章
-015. MacMenuBar - Recently
-016. 便宜VPS网 - 最新发布
-017. Read Something Wonderful - Articles
-018. 云谦的博客 - 文章
-019. AI 博客 - 归档-全部文章
-020. Apache - APISIX 博客
-021. 支流科技 - 博客
-022. APNIC - Blog
-023. 宝玉 - Blog
-024. 不良林 - 全部文章
-025. Ceph - Blog
-026. 川流 - 严选
-027. 云原生社区 - 博客
-028. cmpxchg8b - Articles
-029. Carnegie Mellon University - Andy Pavlo Blog
-030. 博客园 - 10 天推荐排行榜
-031. Cohere - Blog
-032. Coolidge Corner Theatre - Film Guide
-033. Coolidge Corner Theatre - News
-034. CSDN - User Feed
-035. Cursor - Blog
-036. 道宣的窝 - 推荐阅读文章
-037. 大眼仔旭 - 分类
-038. Eagle - Blog
-039. Enterprise Craftsmanship - Archives
-040. 免費資源網路社群 - 最新文章
-041. 纷享销客 CRM - 文章
-042. Yu Gao - Blog
-043. Hamel's Blog - Blog
-044. Hedwig - Posts
-045. HiFeng'Blog - 最近发表
-046. imhcg的信息站 - Engineering blogs
-047. Open Github社区 - 合集
-048. 台灣角川 - 角編新聞台
-049. Kun Cheng - Essay
-050. 荒岛 - 最新发布
-051. LangChain Blog - Blog
+008. 不良林 - 全部文章
+009. Ceph - Blog
+010. 川流 - 严选
+011. 云原生社区 - 博客
+012. cmpxchg8b - Articles
+013. Carnegie Mellon University - Andy Pavlo Blog
+014. 博客园 - 10 天推荐排行榜
+015. Cohere - Blog
+016. Coolidge Corner Theatre - Film Guide
+017. Coolidge Corner Theatre - News
+018. CSDN - User Feed
+019. Cursor - Blog
+020. 道宣的窝 - 推荐阅读文章
+021. 大眼仔旭 - 分类
+022. 雨苁博客 - 分类
+023. 雨苁博客 - 首页
+024. Delta Lake - Blogs
+025. Eagle - Blog
+026. 英語之家 - 首頁
+027. Enterprise Craftsmanship - Archives
+028. 免費資源網路社群 - 最新文章
+029. FreeBuf - 文章
+030. 纷享销客 CRM - 文章
+031. Yu Gao - Blog
+032. Google - Developers Blog
+033. Google - Research Blog
+034. Hamel's Blog - Blog
+035. Hedwig - Posts
+036. HiFeng'Blog - 最近发表
+037. Hudson River Trading - Tech Blog
+038. imhcg的信息站 - Engineering blogs
+039. Immich - Cursed Knowledge
+040. 子方有料 - 最新文章
+041. Open Github社区 - 合集
+042. James Clear - Book Summaries
+043. James Clear - Great Speeches
+044. James Clear - Quotes
+045. James Clear - 3-2-1 Newsletter
+046. 台灣角川 - 角編新聞台
+047. Kun Cheng - Essay
+048. 荒岛 - 最新发布
+049. LangChain Blog - Blog
+050. 土猛的员外 - 文章
+051. MacMenuBar - Recently
 052. Mashiro's Baumkuchen - Blog
 053. Mathpix - Blog
-054. meteoblue - Weather News
-055. Niels Berglund Blog - Blog
-056. Obsidian - Publish
-057. Paul Graham - Essays
-058. Perplexity - Blog
-059. 电脑玩物 - 每日精选文章
-060. React - Blog
-061. Stanford - Hazy Research Blog
-062. The Gradient - Posts
-063. thzt - Blog
-064. Uber - Engineering
-065. WordPress - WordPress
-066. 虎皮椒 - 文章
-067. 新语丝 - 新到资料
-068. 甬哥侃侃侃YouTube教程摘要随笔 - 最新发表
-069. 竹白 - 文章
-070. 竹白 - 上周热门 TOP 20
-071. 国外主机测评 - 最新发布
-072. 浙江大学可视分析小组 - 博客
-073. 赵容部落 - 最新文章
-074. 雨苁博客 - 分类
-075. 雨苁博客 - 首页
-076. Medium - Personalized Recommendations - Following
-077. Medium - List
-078. Google - Developers Blog
-079. Google - Research Blog
+054. Medium - Personalized Recommendations - Following
+055. Medium - List
+056. meteoblue - Weather News
+057. Niels Berglund Blog - Blog
+058. Obsidian - Publish
+059. Oct0pu5 blog - Oct的小破站
+060. Paul Graham - Essays
+061. Perplexity - Blog
+062. 便宜VPS网 - 最新发布
+063. 电脑玩物 - 每日精选文章
+064. React - Blog
+065. Read Something Wonderful - Articles
+066. 云谦的博客 - 文章
+067. Stanford - Hazy Research Blog
+068. The Gradient - Posts
+069. thzt - Blog
+070. Uber - Engineering
+071. WordPress - WordPress
+072. 虎皮椒 - 文章
+073. 新语丝 - 新到资料
+074. 甬哥侃侃侃YouTube教程摘要随笔 - 最新发表
+075. 竹白 - 文章
+076. 竹白 - 上周热门 TOP 20
+077. 国外主机测评 - 最新发布
+078. 浙江大学可视分析小组 - 博客
+079. 赵容部落 - 最新文章
 
 
 📁 Category: 传统媒体 (traditional-media.opml) - Count: 74
 ----------------------------------------
-001. 参考消息 - 栏目
-002. 四川广播电视台 - 电视回放
-003. 大公文匯網 - 新聞
-004. TVer - Series
-005. ABC News (Australian Broadcasting Corporation) - Channel & Topic
-006. 半月谈 - 栏目
-007. Caixin Global - Latest News
-008. Canadian Broadcasting Corporation - News
-009. 中国经济网 - 地方经济
-010. Council on Foreign Relations - News
-011. 中国环球电视网 - 播客
-012. 中国日报网 - 英语点津
-013. 中時新聞網 - 分類
-014. CNBC - Full article RSS
-015. DealStreetAsia - Home
-016. DealStreetAsia - Section
-017. Ekantipur / कान्तिपुर (Nepal) - Full Article RSS
-018. ESPN - News
-019. Foreign Affairs - RSS
-020. Financial Times - myFT personal RSS
-021. GQ - News
-022. 广州日报 - 客户端
-023. 湖南日报 - 电子刊物
-024. 中国新闻周刊 - 栏目
-025. 新华每日电讯 - 今日
-026. MSN - News
-027. New Yorker - Articles
-028. NHK - WORLD-JAPAN - Top Stories
-029. NHK - News Web Easy
-030. NPR (National Public Radio) - News
-031. 新唐人电视台 - 频道
-032. 东网 - Money18
-033. 求是网 - 分类
-034. 求是网 - 在线读刊
-035. Reuters - Category/Topic/Author
-036. Radio Free Asia (RFA) 自由亚洲电台 - News
-037. Sankei Shimbun 産経新聞 - News
-038. Solidot - 最新消息
-039. 希望之声 - 频道
-040. Sputnik News 俄罗斯卫星通讯社 - Category
-041. 中国科技网 - 科技日报
-042. Russian News Agency TASS - News
-043. The Atlantic - News
-044. The Hindu - Topic
-045. 台視新聞網 - 分类
-046. The Washington Post - App
-047. WIRED - Tags
-048. The Wall Street Journal (WSJ) 华尔街日报 - News
-049. The Australian Financial Review - Latest
-050. AP News - Topics
-051. BBC - Topics - 中文
-052. BBC - Topics
-053. 新京报 - 分类
-054. 新京报 - 分类
-055. 北极星电力网 - 风电
-056. 北极星电力网 - 环保要闻
-057. 北极星电力网 - 光伏
-058. 中央通讯社 - 分类 (网页爬虫方法)
-059. 中央通讯社 - 分类
-060. 天下雜誌 - 主頻道
-061. 天下雜誌 - 最新上線
-062. DNA India - News
-063. DW Deutsche Welle - News
-064. DW Deutsche Welle - RSS
-065. 南方周末 - 热门文章
-066. 南方周末 - 频道
-067. 鏡週刊 Mirror Media - 分类
-068. 鏡週刊 Mirror Media - 首页
-069. 南方都市报 - 奥一网
-070. 公視新聞網 - 專題策展
-071. 南方网 - 南方 +（按栏目 ID）
-072. The Economist - Global Business Review
-073. The Economist - Category
+001. ABC News (Australian Broadcasting Corporation) - Channel & Topic
+002. The Australian Financial Review - Latest
+003. AP News - Topics
+004. 半月谈 - 栏目
+005. BBC - Topics - 中文
+006. BBC - Topics
+007. 新京报 - 分类
+008. 新京报 - 分类
+009. 北极星电力网 - 风电
+010. 北极星电力网 - 环保要闻
+011. 北极星电力网 - 光伏
+012. Caixin Global - Latest News
+013. 参考消息 - 栏目
+014. Canadian Broadcasting Corporation - News
+015. 中国经济网 - 地方经济
+016. Council on Foreign Relations - News
+017. 中国环球电视网 - 播客
+018. 中国日报网 - 英语点津
+019. 中時新聞網 - 分類
+020. 中央通讯社 - 分类
+021. 中央通讯社 - 分类 (网页爬虫方法)
+022. CNBC - Full article RSS
+023. 天下雜誌 - 主頻道
+024. 天下雜誌 - 最新上線
+025. DealStreetAsia - Home
+026. DealStreetAsia - Section
+027. DNA India - News
+028. DW Deutsche Welle - News
+029. DW Deutsche Welle - RSS
+030. Ekantipur / कान्तिपुर (Nepal) - Full Article RSS
+031. ESPN - News
+032. Foreign Affairs - RSS
+033. Financial Times - myFT personal RSS
+034. GQ - News
+035. 广州日报 - 客户端
+036. 湖南日报 - 电子刊物
+037. 中国新闻周刊 - 栏目
+038. 南方周末 - 热门文章
+039. 南方周末 - 频道
+040. 鏡週刊 Mirror Media - 分类
+041. 鏡週刊 Mirror Media - 首页
+042. 新华每日电讯 - 今日
+043. MSN - News
+044. New Yorker - Articles
+045. NHK - News Web Easy
+046. NHK - WORLD-JAPAN - Top Stories
+047. NPR (National Public Radio) - News
+048. 新唐人电视台 - 频道
+049. 南方都市报 - 奥一网
+050. 东网 - Money18
+051. 公視新聞網 - 專題策展
+052. 求是网 - 分类
+053. 求是网 - 在线读刊
+054. Reuters - Category/Topic/Author
+055. Radio Free Asia (RFA) 自由亚洲电台 - News
+056. Sankei Shimbun 産経新聞 - News
+057. 四川广播电视台 - 电视回放
+058. Solidot - 最新消息
+059. 希望之声 - 频道
+060. 南方网 - 南方 +（按栏目 ID）
+061. Sputnik News 俄罗斯卫星通讯社 - Category
+062. 中国科技网 - 科技日报
+063. Russian News Agency TASS - News
+064. The Atlantic - News
+065. The Hindu - Topic
+066. 大公文匯網 - 新聞
+067. 台視新聞網 - 分类
+068. TVer - Series
+069. The Washington Post - App
+070. WIRED - Tags
+071. The Wall Street Journal (WSJ) 华尔街日报 - News
+072. The Economist - Category
+073. The Economist - Global Business Review
 074. The Economist - Espresso
 
 
 📁 Category: Program-Update (program-update.opml) - Count: 72
 ----------------------------------------
-001. AppStare - Comments
-002. daum - Potplayer Update History
-003. Home Assistant - HACS Repositories
-004. Docker Hub - Image New Build
-005. Docker Hub - Owner Repositories
-006. Docker Hub - Image New Tag
-007. Postman - Release Notes
-008. RemNote - Changelog
-009. Unraid - Community Apps
-010. GoFans - 最新限免 / 促销应用
-011. 联想 - 驱动
-012. NPM - Package
-013. 小米 - 小米应用商店金米奖
-014. qBittorrent - News
-015. 423Down - 423Down
-016. Alpine Linux - Packages
-017. Amazon - Kindle Software Updates
-018. Android - SDK Platform Tools release notes
-019. Android - Security Bulletins
-020. Anytxt Searcher - Release Notes
-021. AppSales - Category
-022. AppSales - Watchlist Charts
-023. Apple - App Update
-024. Apple - Security releases
-025. App Store/Mac App Store - Price Drop
-026. App Store/Mac App Store - 每日精品限免 / 促销应用（鲜面连线 by AppSo）
-027. App Store/Mac App Store - In-App-Purchase Price Drop Alert
-028. ASUS - BIOS
-029. Brave - Release Notes
-030. Chocolatey - Package
-031. Civitai - Latest models
-032. Claude - Code Changelog
-033. WizTree - What's New
-034. Eagle - Changelog
-035. F-Droid - App Update
-036. Infuse - Release Notes
-037. GitKraken - Release Notes
-038. Greasy Fork - Script Feedback
-039. Greasy Fork - Script Update
-040. Greasy Fork - Script Version History
-041. ImageMagick - Changelog
+001. 423Down - 423Down
+002. Alpine Linux - Packages
+003. Amazon - Kindle Software Updates
+004. Android - SDK Platform Tools release notes
+005. Android - Security Bulletins
+006. Anytxt Searcher - Release Notes
+007. AppSales - Category
+008. AppSales - Watchlist Charts
+009. Apple - App Update
+010. Apple - Security releases
+011. AppStare - Comments
+012. App Store/Mac App Store - In-App-Purchase Price Drop Alert
+013. App Store/Mac App Store - Price Drop
+014. App Store/Mac App Store - 每日精品限免 / 促销应用（鲜面连线 by AppSo）
+015. ASUS - BIOS
+016. 哔哩哔哩 bilibili - 更新情报
+017. Brave - Release Notes
+018. Chocolatey - Package
+019. Civitai - Latest models
+020. Claude - Code Changelog
+021. daum - Potplayer Update History
+022. WizTree - What's New
+023. Docker Hub - Image New Build
+024. Docker Hub - Owner Repositories
+025. Docker Hub - Image New Tag
+026. Eagle - Changelog
+027. F-Droid - App Update
+028. Infuse - Release Notes
+029. GitKraken - Release Notes
+030. GoFans - 最新限免 / 促销应用
+031. Google - Extension Update
+032. Google - Jules Changelog
+033. Google - Play Store Update
+034. Greasy Fork - Script Feedback
+035. Greasy Fork - Script Update
+036. Greasy Fork - Script Version History
+037. Home Assistant - HACS Repositories
+038. ImageMagick - Changelog
+039. 异次元软件世界 - 分类
+040. 异次元软件世界 - 首页
+041. 异次元软件世界 - 标签
 042. IPSW.me - Apple Firmware Update-IPSWs/OTAs version
 043. IPSW.dev - Apple latest beta firmware
 044. Kiro - Changelog
-045. LineageOS - Changes
-046. REPACK скачать - REPACK скачать
-047. MacUpdate - Update
-048. Neat Download Manager - Download
-049. Next.js - Blog
-050. Not a Tesla App - Tesla Software Updates
-051. Notion - Release
-052. Perplexity - Changelog
-053. PuTTY - Change Log
-054. Raycast - Changelog
-055. RSSHub - New routes
-056. Scoop - Apps
-057. 腾讯 - 更新日志
-058. TiddlyWiki - Releases
-059. TradingView - Desktop releases and release notes
-060. Typeless - Changelog
-061. Typora - Changelog
-062. Typst - Universe
-063. WebCatalog - Changelog
-064. Zotero - Version History
-065. 哔哩哔哩 bilibili - 更新情报
-066. 异次元软件世界 - 首页
-067. 异次元软件世界 - 分类
-068. 异次元软件世界 - 标签
-069. OpenAI - ChatGPT - Release Notes
-070. Google - Extension Update
-071. Google - Jules Changelog
-072. Google - Play Store Update
+045. 联想 - 驱动
+046. LineageOS - Changes
+047. REPACK скачать - REPACK скачать
+048. MacUpdate - Update
+049. 小米 - 小米应用商店金米奖
+050. Neat Download Manager - Download
+051. Next.js - Blog
+052. Not a Tesla App - Tesla Software Updates
+053. Notion - Release
+054. NPM - Package
+055. OpenAI - ChatGPT - Release Notes
+056. Perplexity - Changelog
+057. Postman - Release Notes
+058. PuTTY - Change Log
+059. qBittorrent - News
+060. Raycast - Changelog
+061. RemNote - Changelog
+062. RSSHub - New routes
+063. Scoop - Apps
+064. 腾讯 - 更新日志
+065. TiddlyWiki - Releases
+066. TradingView - Desktop releases and release notes
+067. Typeless - Changelog
+068. Typora - Changelog
+069. Typst - Universe
+070. Unraid - Community Apps
+071. WebCatalog - Changelog
+072. Zotero - Version History
 
 
 📁 Category: 论坛 (bbs.opml) - Count: 57
 ----------------------------------------
 001. 8264 - 列表
-002. 火线 - Zone
-003. LA UOSC社区 - 最热 / 最新帖子
-004. MIUI - 小米社区用户发帖
-005. 小特社区 - 首页帖子
-006. 4chan - Board's catalog
-007. Deepin - BBS Home Page
-008. Deepin - 首页主题列表
-009. Discourse - Latest posts
-010. 斗鱼直播 - 鱼吧帖子
-011. 电鸭社区 - 工作机会
-012. 电鸭社区 - 分类文章
-013. 威锋 - 社区
-014. Meteor - 看板列表
-015. Meteor - 看板
-016. 盛趣游戏在线 - 帖子
-017. 盛趣游戏在线 - 游戏近况
-018. Zuvio - 校園話題
-019. Zuvio - 看板列表
-020. 19 楼 - 头条
-021. 一亩三分地 - 录取结果
-022. 一亩三分地 - 标签
-023. 一亩三分地 - 分区
-024. 一亩三分地 - 帖子
-025. 一亩三分地 - 博客
-026. Chiphell - 分类
-027. 虫部落 - 最新发表
-028. Elastic 中文社区 - 发现
-029. 飞客茶馆 - 会员说
-030. 看雪 - 论坛
-031. LearnKu - 社区
-032. NGA - 分区帖子
-033. NGA - 帖子
+002. 19 楼 - 头条
+003. 一亩三分地 - 博客
+004. 一亩三分地 - 标签
+005. 一亩三分地 - 录取结果
+006. 一亩三分地 - 分区
+007. 一亩三分地 - 帖子
+008. 4chan - Board's catalog
+009. Chiphell - 分类
+010. 虫部落 - 最新发表
+011. Deepin - BBS Home Page
+012. Deepin - 首页主题列表
+013. Discourse - Latest posts
+014. 斗鱼直播 - 鱼吧帖子
+015. 丁香园 - 板块
+016. 丁香园 - 个人帖子
+017. 丁香园 - 专题
+018. Elastic 中文社区 - 发现
+019. 电鸭社区 - 工作机会
+020. 电鸭社区 - 分类文章
+021. 威锋 - 社区
+022. 飞客茶馆 - 会员说
+023. 火线 - Zone
+024. 看雪 - 论坛
+025. LearnKu - 社区
+026. LA UOSC社区 - 最热 / 最新帖子
+027. Meteor - 看板列表
+028. Meteor - 看板
+029. MIUI - 小米社区用户发帖
+030. NGA - 分区帖子
+031. NGA - 帖子
+032. 牛客网 - 讨论区
+033. 牛客网 - 面经
 034. 牛客网 - 求职推荐
 035. 牛客网 - 校招日程
-036. 牛客网 - 讨论区
-037. 牛客网 - 面经
-038. 品葱 - 精选
-039. 品葱 - 发现
-040. PKMer - 最近更新
-041. PLAYNO.1 玩樂達人 - AV
-042. PLAYNO.1 玩樂達人 - 情趣
-043. ResetEra - Thread latest posts (text & images)
-044. 恩山无线论坛 - 板块
-045. Saraba1st - 论坛摘要
-046. 第一会所 - 作者
-047. 第一会所 - 子版块
-048. 通信人家园 - 论坛 频道
-049. 司机社 - 论坛
-050. 司机社 - 排行榜
-051. 百合会 - BBS - 板块
-052. 百合会 - BBS - 讨论串
-053. 猿料 - 主题
-054. 丁香园 - 板块
-055. 丁香园 - 个人帖子
-056. 丁香园 - 专题
-057. 腾讯网 - 腾讯频道
+036. 品葱 - 精选
+037. 品葱 - 发现
+038. PKMer - 最近更新
+039. PLAYNO.1 玩樂達人 - AV
+040. PLAYNO.1 玩樂達人 - 情趣
+041. 腾讯网 - 腾讯频道
+042. ResetEra - Thread latest posts (text & images)
+043. 恩山无线论坛 - 板块
+044. Saraba1st - 论坛摘要
+045. 盛趣游戏在线 - 帖子
+046. 盛趣游戏在线 - 游戏近况
+047. 第一会所 - 作者
+048. 第一会所 - 子版块
+049. 通信人家园 - 论坛 频道
+050. 小特社区 - 首页帖子
+051. 司机社 - 论坛
+052. 司机社 - 排行榜
+053. 百合会 - BBS - 板块
+054. 百合会 - BBS - 讨论串
+055. 猿料 - 主题
+056. Zuvio - 看板列表
+057. Zuvio - 校園話題
 
 
 📁 Category: 图片 (picture.opml) - Count: 54
 ----------------------------------------
-001. yande.re - Popular Recent Posts
-002. Konachan.com Anime Wallpapers - Popular Recent Posts
-003. Konachan.com Anime Wallpapers - Popular Recent Posts
-004. EVERIA.CLUB - Latest
-005. EVERIA.CLUB - Search
-006. EVERIA.CLUB - Images with category
-007. EVERIA.CLUB - Images with tag
-008. Fantia - Search
-009. Fantia - User Posts
-010. Gelbooru - 标签查询
-011. Pinterest - User
-012. Pixabay - Search
-013. 500px 摄影社区 - 部落影集
-014. 8KCosplay - 最新
-015. 8KCosplay - 标签
-016. Skeb - Creator Works
-017. Voronoi - Editor's Pick Posts
-018. Voronoi - Home Posts
-019. Voronoi - Latest Posts
-020. Voronoi - Popular Posts
-021. Voronoi - Search Keyword Posts
-022. 1x.com - Gallery
-023. BaoBua - Category
-024. BaoBua - Latest
-025. BaoBua - Search
-026. 北京天文馆 - 每日一图
-027. Booru - MMDArchive 标签查询
-028. CosplayTele - Category
-029. CosplayTele - Latest
-030. CosplayTele - Popular
-031. CosplayTele - Tag
+001. 1x.com - Gallery
+002. 4KHD - Category
+003. 4KHD - Latest
+004. 4KUP - Category
+005. 4KUP - Latest
+006. 4KUP - Popular
+007. 4KUP - Tag
+008. 500px 摄影社区 - 部落影集
+009. 8KCosplay - 最新
+010. 8KCosplay - 标签
+011. BaoBua - Category
+012. BaoBua - Latest
+013. BaoBua - Search
+014. 北京天文馆 - 每日一图
+015. Booru - MMDArchive 标签查询
+016. CosplayTele - Category
+017. CosplayTele - Latest
+018. CosplayTele - Popular
+019. CosplayTele - Tag
+020. 喷嚏 - 主题
+021. 喷嚏 - 图卦
+022. E-Hentai - Search
+023. E-Hentai - Tag
+024. EVERIA.CLUB - Images with category
+025. EVERIA.CLUB - Latest
+026. EVERIA.CLUB - Search
+027. EVERIA.CLUB - Images with tag
+028. Fantia - Search
+029. Fantia - User Posts
+030. Gelbooru - 标签查询
+031. Google - Update
 032. 极品性感美女 - 搜索
 033. 极品性感美女 - 分类
 034. 极品性感美女 - 本周热门
-035. kpopping - Pics
-036. Magnum Photos - Magazine
-037. National Geographic - Daily Photo
-038. wallhaven - Search
-039. 4KHD - Category
-040. 4KHD - Latest
-041. 4KUP - Popular
-042. 4KUP - Category
-043. 4KUP - Latest
-044. 4KUP - Tag
-045. 喷嚏 - 主题
-046. 喷嚏 - 图卦
-047. E-Hentai - Search
-048. E-Hentai - Tag
-049. MissKON - Top k days
-050. MissKON - Posts
-051. MissKON - Tag
-052. NASA - Cheng Kung University Mirror
-053. NASA - Astronomy Picture of the Day
-054. Google - Update
+035. Konachan.com Anime Wallpapers - Popular Recent Posts
+036. Konachan.com Anime Wallpapers - Popular Recent Posts
+037. kpopping - Pics
+038. Magnum Photos - Magazine
+039. MissKON - Posts
+040. MissKON - Tag
+041. MissKON - Top k days
+042. NASA - Cheng Kung University Mirror
+043. NASA - Astronomy Picture of the Day
+044. National Geographic - Daily Photo
+045. Pinterest - User
+046. Pixabay - Search
+047. Skeb - Creator Works
+048. Voronoi - Editor's Pick Posts
+049. Voronoi - Home Posts
+050. Voronoi - Latest Posts
+051. Voronoi - Popular Posts
+052. Voronoi - Search Keyword Posts
+053. wallhaven - Search
+054. yande.re - Popular Recent Posts
 
 
 📁 Category: 其他 (other.opml) - Count: 51
 ----------------------------------------
-001. 盯梢 - 频道
-002. Galxe - Quest
-003. 贝壳研究院 - 研究成果
-004. LuMa - Events
-005. QuestN - Events
-006. 爱发电 - 用户动态
-007. 爱发电 - 发现用户
-008. Bing - 每日壁纸
-009. 轻松游牧-远程工作聚集地 - 远程工作列表
-010. 新假期周刊 - 最新文章
-011. HiringCafe - Jobs
-012. Urban Dictionary - Random words
-013. DataGuidance - News
+001. 爱发电 - 用户动态
+002. 爱发电 - 发现用户
+003. Apple - Exchange and Repair Extension Programs
+004. Bing - 每日壁纸
+005. 中国期货业协会 - 分析师园地
+006. ClickMe - 文章
+007. DataGuidance - News
+008. Digital Policy Alert - Activity Tracker
+009. 盯梢 - 频道
+010. 轻松游牧-远程工作聚集地 - 远程工作列表
+011. Galxe - Quest
+012. Google - Alerts
+013. Google - Search
 014. 骨朵数据 - 日榜
-015. Product Hunt - Top Products Launching Today
-016. Wise - FX Pair Yesterday
-017. Wellcee 唯心所寓 - 租房信息
-018. Wellcee 唯心所寓 - 支持的城市
-019. Apple - Exchange and Repair Extension Programs
-020. 中国期货业协会 - 分析师园地
-021. ClickMe - 文章
-022. Digital Policy Alert - Activity Tracker
-023. iDaily - 每日环球视野
-024. I Know What You Download - Daily Torrents Statistics
-025. Instructables - Projects
-026. 爱 Q 生活网 - 最近更新
-027. 艾瑞咨询 - 研究报告
-028. KPMG - Insights
-029. Naturalism.org - What's New
-030. 中国互联网联合辟谣平台 - 今日辟谣
-031. Radio France Internationale - Generic News
-032. RSSHub - Transformation - HTML
-033. RSSHub - Transformation - JSON
-034. 星島日報 - 即時
-035. 台灣大哥大 - 資費公告
-036. U9A9 - Search
-037. 裏垢女子まとめ - User
-038. 华西医院 - 招聘公告
-039. ZAKER - 分类
-040. ZAKER - 精读
-041. 界面新闻 - 栏目
-042. 界面新闻 - 界面号
-043. 界面新闻 - 专题
-044. 腾讯网 - 最新辟谣
-045. Taiwan FactCheck Center - 分類
-046. Taiwan FactCheck Center - 最新查核報告
+015. HiringCafe - Jobs
+016. iDaily - 每日环球视野
+017. I Know What You Download - Daily Torrents Statistics
+018. Instructables - Projects
+019. 爱 Q 生活网 - 最近更新
+020. 艾瑞咨询 - 研究报告
+021. 界面新闻 - 界面号
+022. 界面新闻 - 栏目
+023. 界面新闻 - 专题
+024. 贝壳研究院 - 研究成果
+025. KPMG - Insights
+026. LuMa - Events
+027. Naturalism.org - What's New
+028. 中国互联网联合辟谣平台 - 今日辟谣
+029. Product Hunt - Top Products Launching Today
+030. 腾讯网 - 最新辟谣
+031. QuestN - Events
+032. Radio France Internationale - Generic News
+033. RSSHub - Transformation - HTML
+034. RSSHub - Transformation - JSON
+035. 星島日報 - 即時
+036. 台灣大哥大 - 資費公告
+037. Taiwan FactCheck Center - 分類
+038. Taiwan FactCheck Center - 最新查核報告
+039. U9A9 - Search
+040. 裏垢女子まとめ - User
+041. Urban Dictionary - Random words
+042. 华西医院 - 招聘公告
+043. 新假期周刊 - 最新文章
+044. Wellcee 唯心所寓 - 租房信息
+045. Wellcee 唯心所寓 - 支持的城市
+046. Wise - FX Pair Yesterday
 047. 紳士漫畫 - 分类更新
 048. 紳士漫畫 - 最新
 049. 紳士漫畫 - 標籤更新
-050. Google - Alerts
-051. Google - Search
+050. ZAKER - 分类
+051. ZAKER - 精读
 
 
 📁 Category: Journal (journal.opml) - Count: 45
 ----------------------------------------
-001. INSPIRE - Literature Search
-002. INSPIRE - Author Search
-003. Link Research - Articles
-004. Academia - interest
-005. American Economic Association - Journal
-006. 社科期刊网 - 社会学研究
-007. BioOne - Featured articles
-008. BioOne - Journals
+001. Academia - interest
+002. American Economic Association - Journal
+003. 社科期刊网 - 社会学研究
+004. BioOne - Featured articles
+005. BioOne - Journals
+006. caa.reviews - Book Reviews
+007. caa.reviews - Essays
+008. caa.reviews - Exhibition Reviews
 009. 中国知网 - 网络首发
 010. 中国知网 - 期刊
-011. IEEE Computer Society - IEEE Symposium on Security and Privacy
-012. MDPI - Journal
-013. 管理世界 - 分类
-014. Nature Journal - Cover Story
-015. Nature Journal - Research Highlight
-016. Nature Journal - Latest Research
-017. Nature Journal - Journal List
-018. Network and Distributed System Security (NDSS) Symposium - Accepted papers
-019. Oxford University Press - Oxford Academic - Journal
-020. 普世社会科学研究所 - 最新文章
-021. Cool Papers - Topic
-022. Cool Papers - Category
-023. Royal Society of Chemistry - Journal
-024. Science Magazine - Blogs
-025. Science Magazine - Cover Story
-026. Science Magazine - Current Issue
-027. Science Magazine - First Release
-028. ScienceDirect - Call for Papers
-029. ScienceDirect - Current Issue
-030. ScienceDirect - Journal
-031. 上海大学 - 《社会》杂志当期目录
-032. ACM Special Interest Group on Security Audit and Control - The ACM Conference on Computer and Communications Security
-033. Springer - Journal
-034. TCTMD - Conference News
-035. The University of Chicago Press: Journals - Current Issue
-036. USENIX - ;login:
-037. USENIX - Security Symposia
-038. X-MOL - Journal
-039. caa.reviews - Book Reviews
-040. caa.reviews - Essays
-041. caa.reviews - Exhibition Reviews
-042. National Bureau of Economic Research - All Papers
-043. National Bureau of Economic Research - New Papers
-044. Google - Scholar Author Citations
-045. Google - Scholar Keywords Monitoring
+011. Google - Scholar Author Citations
+012. Google - Scholar Keywords Monitoring
+013. IEEE Computer Society - IEEE Symposium on Security and Privacy
+014. INSPIRE - Author Search
+015. INSPIRE - Literature Search
+016. Link Research - Articles
+017. MDPI - Journal
+018. 管理世界 - 分类
+019. Nature Journal - Cover Story
+020. Nature Journal - Research Highlight
+021. Nature Journal - Latest Research
+022. Nature Journal - Journal List
+023. National Bureau of Economic Research - All Papers
+024. National Bureau of Economic Research - New Papers
+025. Network and Distributed System Security (NDSS) Symposium - Accepted papers
+026. Oxford University Press - Oxford Academic - Journal
+027. 普世社会科学研究所 - 最新文章
+028. Cool Papers - Category
+029. Cool Papers - Topic
+030. Royal Society of Chemistry - Journal
+031. Science Magazine - Blogs
+032. Science Magazine - Cover Story
+033. Science Magazine - Current Issue
+034. Science Magazine - First Release
+035. ScienceDirect - Call for Papers
+036. ScienceDirect - Current Issue
+037. ScienceDirect - Journal
+038. 上海大学 - 《社会》杂志当期目录
+039. ACM Special Interest Group on Security Audit and Control - The ACM Conference on Computer and Communications Security
+040. Springer - Journal
+041. TCTMD - Conference News
+042. The University of Chicago Press: Journals - Current Issue
+043. USENIX - ;login:
+044. USENIX - Security Symposia
+045. X-MOL - Journal
 
 
 📁 Category: 阅读 (reading.opml) - Count: 42
@@ -1526,106 +1526,106 @@ RSSHub Route List (Updated: 2026-12-18 06:14)
 003. 爱思想 - 栏目
 004. 爱思想 - 思想库（专栏）
 005. 爱思想 - 专题
-006. 搬书匠 - 分类
-007. 书伴 - 分类
-008. 刺猬猫 - 章节
-009. 番茄小说 - 小说更新
-010. Free Computer Books - Book List
-011. 国门传媒在线 - 中国海关
-012. 欢乐书客 - 章节
-013. Inoreader - HTML Clip
-014. Inoreader - RSS
-015. 晋江文学城 - 作者最新作品
-016. 晋江文学城 - 作品章节
-017. カクヨム - 投稿
-018. 哔哩轻小说 - 小说更新
-019. 哔哩轻小说 - 卷
-020. MagazineLib - Latest Magazine
-021. Nautiljon - France manga releases
-022. 虚词 - 版块
-023. Penguin Random House - Articles
-024. Penguin Random House - Book Lists
-025. 起点 - 作品章节
-026. 起点 - 限时免费下期预告
-027. 起点 - 限时免费
-028. SF 轻小说 - 章节
-029. 東立出版社 - 新聞
-030. 轻小说文库 - 章节
-031. 中文成人文學網 - 短篇
-032. 意林杂志 - 文章列表
-033. 意林杂志 - 近期文章汇总
-034. 日本語多読道場 - 等级
-035. 纵横中文网 - 章节更新
-036. 知轩藏书 - 小说列表
-037. Asianfanfics - 标签
-038. Asianfanfics - 关键词
-039. SoBooks - 首页
-040. SoBooks - 标签
-041. Syosetu - R18 Rankings
-042. Syosetu - Search
+006. Asianfanfics - 标签
+007. Asianfanfics - 关键词
+008. 搬书匠 - 分类
+009. 书伴 - 分类
+010. 刺猬猫 - 章节
+011. 番茄小说 - 小说更新
+012. Free Computer Books - Book List
+013. 国门传媒在线 - 中国海关
+014. 欢乐书客 - 章节
+015. Inoreader - HTML Clip
+016. Inoreader - RSS
+017. 晋江文学城 - 作者最新作品
+018. 晋江文学城 - 作品章节
+019. カクヨム - 投稿
+020. 哔哩轻小说 - 小说更新
+021. 哔哩轻小说 - 卷
+022. MagazineLib - Latest Magazine
+023. Nautiljon - France manga releases
+024. 虚词 - 版块
+025. Penguin Random House - Articles
+026. Penguin Random House - Book Lists
+027. 起点 - 作品章节
+028. 起点 - 限时免费下期预告
+029. 起点 - 限时免费
+030. SF 轻小说 - 章节
+031. SoBooks - 首页
+032. SoBooks - 标签
+033. Syosetu - R18 Rankings
+034. Syosetu - Search
+035. 東立出版社 - 新聞
+036. 轻小说文库 - 章节
+037. 中文成人文學網 - 短篇
+038. 意林杂志 - 文章列表
+039. 意林杂志 - 近期文章汇总
+040. 日本語多読道場 - 等级
+041. 纵横中文网 - 章节更新
+042. 知轩藏书 - 小说列表
 
 
 📁 Category: Shopping (shopping.opml) - Count: 41
 ----------------------------------------
-001. Ktown4u - Get the products on sale
-002. Uniqlo - New Arrivals
-003. 中国养猪网 - 全国今日生猪价格
-004. 多抓鱼 - 搜索结果
-005. Snow Peak - New Arrivals(USA)
-006. Mercari - 关键词
-007. 上海东方艺术中心 - 演出月历
-008. 秀动网 - 按音乐人 - 演出更新
-009. 秀动网 - 按城市 - 演出更新
-010. 秀动网 - 演出搜索
-011. 秀动网 - 按场地 - 演出更新
-012. 0818 团 - 分类
-013. 五大唱片 - 新貨上架
-014. 玩物志 - 产品
-015. 原價屋 - 促銷&開箱
-016. 大麦网 - 票务更新
-017. 逛丢 - 九块九
-018. 逛丢 - 国内折扣 / 海外折扣
-019. 逛丢 - 一小时风云榜
-020. 逛丢 - 关键字搜索
-021. Hot Toys - Toys List
-022. hotukdeals - hottest
-023. IKEA - UK - New Product Release
-024. IKEA - 中国 - 低价优选
-025. IKEA - 中国 - 当季新品推荐
-026. 摩点 - 众筹
-027. Openrice開飯喇 - 香港餐廳精選優惠券
-028. Openrice開飯喇 - 香港餐廳排行榜
-029. Openrice開飯喇 - 香港餐厅滋讯
-030. Patagonia - New Arrivals
-031. 上海文化广场 - 节目列表
-032. 什么值得买 - 排行榜
-033. 什么值得买 - 用户文章
-034. 什么值得买 - 用户爆料
-035. 什么值得买 - 好文分类
-036. 什么值得买 - 好文
-037. 什么值得买 - 关键词
-038. 什么值得买 - 商品
-039. 淘宝网 - 众筹项目
-040. Gadget Flow - Category
-041. 特斯拉中国 - 价格
+001. 0818 团 - 分类
+002. 五大唱片 - 新貨上架
+003. 玩物志 - 产品
+004. 原價屋 - 促銷&開箱
+005. 大麦网 - 票务更新
+006. 多抓鱼 - 搜索结果
+007. 逛丢 - 九块九
+008. 逛丢 - 国内折扣 / 海外折扣
+009. 逛丢 - 一小时风云榜
+010. 逛丢 - 关键字搜索
+011. Hot Toys - Toys List
+012. hotukdeals - hottest
+013. IKEA - 中国 - 低价优选
+014. IKEA - 中国 - 当季新品推荐
+015. IKEA - UK - New Product Release
+016. Ktown4u - Get the products on sale
+017. Mercari - 关键词
+018. 摩点 - 众筹
+019. Openrice開飯喇 - 香港餐廳排行榜
+020. Openrice開飯喇 - 香港餐廳精選優惠券
+021. Openrice開飯喇 - 香港餐厅滋讯
+022. Patagonia - New Arrivals
+023. 上海文化广场 - 节目列表
+024. 上海东方艺术中心 - 演出月历
+025. 秀动网 - 按音乐人 - 演出更新
+026. 秀动网 - 按城市 - 演出更新
+027. 秀动网 - 演出搜索
+028. 秀动网 - 按场地 - 演出更新
+029. 什么值得买 - 用户文章
+030. 什么值得买 - 用户爆料
+031. 什么值得买 - 好文分类
+032. 什么值得买 - 好文
+033. 什么值得买 - 关键词
+034. 什么值得买 - 商品
+035. 什么值得买 - 排行榜
+036. Snow Peak - New Arrivals(USA)
+037. 淘宝网 - 众筹项目
+038. 特斯拉中国 - 价格
+039. Gadget Flow - Category
+040. Uniqlo - New Arrivals
+041. 中国养猪网 - 全国今日生猪价格
 
 
 📁 Category: Government (government.opml) - Count: 29
 ----------------------------------------
 001. 中国军网 - 中国人民解放军专业技术人才网
 002. 共产党员网 - 最新发布
-003. 中国无线电协会业余无线电分会 - 最新资讯
-004. 中国无线电协会业余无线电分会 - 考试信息
-005. 北京价格 - 资讯
-006. 北京社科网 - 基金项目管理平台
-007. 北京无线电协会 - 最新资讯
-008. 中国科学学与科技政策研究会 - 研究会动态
-009. 中国科学技术协会 - 通用
-010. 国家药品审评网站 - 首页
-011. 国家药品审评网站 - 指导原则专栏
-012. 中国金融期货交易所 - 交易所公告
-013. 中国疾病预防控制中心 - 通用
-014. 中国无机盐工业协会 - 栏目
+003. 北京价格 - 资讯
+004. 北京社科网 - 基金项目管理平台
+005. 北京无线电协会 - 最新资讯
+006. 中国科学学与科技政策研究会 - 研究会动态
+007. 中国科学技术协会 - 通用
+008. 国家药品审评网站 - 首页
+009. 国家药品审评网站 - 指导原则专栏
+010. 中国金融期货交易所 - 交易所公告
+011. 中国疾病预防控制中心 - 通用
+012. 中国无机盐工业协会 - 栏目
+013. 中国无线电协会业余无线电分会 - 考试信息
+014. 中国无线电协会业余无线电分会 - 最新资讯
 015. 德阳人事考试网 - 考试新闻发布
 016. JapanGov - PDF
 017. Hong Kong Department of Health 香港卫生署 - Press Release
@@ -1646,18 +1646,18 @@ RSSHub Route List (Updated: 2026-12-18 06:14)
 📁 Category: 学习 (study.opml) - Count: 29
 ----------------------------------------
 001. 网易公开课 - 精品课程
-002. DBLP - Keyword Search
-003. ORCID - Works List
-004. 中国人工智能学会 - 学会动态
-005. 中国管理现代化研究会 - 栏目
-006. 中国计算机学会 - 计算机视觉专委会 - 学术动态 - 分类
-007. 中国计算机学会 - 新闻
-008. 中国计算机学会 - 大数据专家委员会
-009. 中国智库网 - 观点与实践
-010. 中国研究生招生信息网 - 考研热点新闻
-011. 中国研究生招生信息网 - 考研动态
-012. 中国研究生招生信息网 - 考研资讯
-013. Chinese Social Science Net - Institute of Law
+002. BBC - Learning English
+003. 中国人工智能学会 - 学会动态
+004. 中国管理现代化研究会 - 栏目
+005. 中国计算机学会 - 计算机视觉专委会 - 学术动态 - 分类
+006. 中国计算机学会 - 新闻
+007. 中国计算机学会 - 大数据专家委员会
+008. 中国智库网 - 观点与实践
+009. 中国研究生招生信息网 - 考研热点新闻
+010. 中国研究生招生信息网 - 考研动态
+011. 中国研究生招生信息网 - 考研资讯
+012. Chinese Social Science Net - Institute of Law
+013. DBLP - Keyword Search
 014. 万维书刊网 - 学术资讯
 015. 福建考试报名网 - 分类
 016. Howtoforge Linux Tutorials - Tutorials
@@ -1666,85 +1666,85 @@ RSSHub Route List (Updated: 2026-12-18 06:14)
 019. 国家哲学社会科学文献中心 - 最新文献
 020. 中国教育考试网 - 国内考试动态
 021. 中国教育考试网 - 日本语能力测试 JLPT 通知
-022. 中国计算机职业技术资格考试 - 软考动态
-023. 山东省教育招生考试院 - 新闻
-024. 上海市教育考试院 - 消息
-025. 全国通信专业技术人员职业水平考试 - 通信考试动态
-026. VisionIAS - Daily News Summary
-027. X-MOL - News
-028. 语雀 - 知识库
-029. BBC - Learning English
+022. ORCID - Works List
+023. 中国计算机职业技术资格考试 - 软考动态
+024. 山东省教育招生考试院 - 新闻
+025. 上海市教育考试院 - 消息
+026. 全国通信专业技术人员职业水平考试 - 通信考试动态
+027. VisionIAS - Daily News Summary
+028. X-MOL - News
+029. 语雀 - 知识库
 
 
 📁 Category: Forecast (forecast.opml) - Count: 16
 ----------------------------------------
-001. 地震速报 - 中国地震台
-002. 地震速报 - 中国地震局
-003. 和风天气 - 近三天天气
-004. 和风天气 - 实时天气
-005. Air-Level - 空气质量
-006. Air-Level - 空气质量排行
-007. 中国气象局 - 天气预报频道
-008. 中国国家应急广播 - 应急新闻
-009. 重庆燃气 - 停气检修通知
-010. Hong Kong Observatory - 全球地震資訊網
-011. Hong Kong Observatory - Current Weather Report
-012. 国家气候中心 - 最新监测
-013. 中央气象台 - 产品
-014. 中央气象台 - 全国气象预警
-015. 停水通知 - 广州市
-016. BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA(Indonesian) - News
+001. Air-Level - 空气质量
+002. Air-Level - 空气质量排行
+003. BADAN METEOROLOGI, KLIMATOLOGI, DAN GEOFISIKA(Indonesian) - News
+004. 中国气象局 - 天气预报频道
+005. 中国国家应急广播 - 应急新闻
+006. 重庆燃气 - 停气检修通知
+007. 地震速报 - 中国地震台
+008. 地震速报 - 中国地震局
+009. Hong Kong Observatory - 全球地震資訊網
+010. Hong Kong Observatory - Current Weather Report
+011. 国家气候中心 - 最新监测
+012. 中央气象台 - 产品
+013. 中央气象台 - 全国气象预警
+014. 和风天气 - 近三天天气
+015. 和风天气 - 实时天气
+016. 停水通知 - 广州市
 
 
 📁 Category: 设计 (design.opml) - Count: 16
 ----------------------------------------
-001. Notefolio - Works
+001. Apple - Design updates
 002. Behance - User Works
 003. Boss 设计 - 分类
-004. Apple - Design updates
-005. 爱果果 - 最新 H5
-006. 幾米 JIMMY S.P.A. Official Website - Books
-007. 幾米 JIMMY S.P.A. Official Website - News
-008. Shopping Design - 文章列表
-009. 站酷 - 发现
-010. 站酷 - 作品总榜单
-011. 站酷 - 用户作品
-012. Dribbble - Keyword
-013. Dribbble - Popular
-014. Dribbble - User (or team)
-015. MakerWorld - Contests
-016. MakerWorld - Trending Models
+004. Dribbble - Keyword
+005. Dribbble - Popular
+006. Dribbble - User (or team)
+007. 爱果果 - 最新 H5
+008. 幾米 JIMMY S.P.A. Official Website - Books
+009. 幾米 JIMMY S.P.A. Official Website - News
+010. MakerWorld - Contests
+011. MakerWorld - Trending Models
+012. Notefolio - Works
+013. Shopping Design - 文章列表
+014. 站酷 - 发现
+015. 站酷 - 作品总榜单
+016. 站酷 - 用户作品
 
 
 📁 Category: 直播 (live.opml) - Count: 14
 ----------------------------------------
-001. Twitch - Live
-002. Twitch - Channel Video
-003. 浪 Play 直播 - 直播间开播
-004. LiSA - Latest Discography
-005. LiSA - News
-006. 斗鱼直播 - 直播间开播
-007. 抖音直播 - 直播间开播
-008. Yoasobi Official - News & Biography
-009. Yoasobi Official - Media
-010. Yoasobi Official - Live
-011. 哔哩哔哩 bilibili - 直播分区
-012. 哔哩哔哩 bilibili - 直播开播
-013. 哔哩哔哩 bilibili - 直播搜索
+001. 哔哩哔哩 bilibili - 直播分区
+002. 哔哩哔哩 bilibili - 直播开播
+003. 哔哩哔哩 bilibili - 直播搜索
+004. 抖音直播 - 直播间开播
+005. 斗鱼直播 - 直播间开播
+006. 浪 Play 直播 - 直播间开播
+007. LiSA - Latest Discography
+008. LiSA - News
+009. Twitch - Live
+010. Twitch - Channel Video
+011. Yoasobi Official - News & Biography
+012. Yoasobi Official - Live
+013. Yoasobi Official - Media
 014. YouTube - Live
 
 
 📁 Category: 出行 (travel.opml) - Count: 9
 ----------------------------------------
 001. 12306 - 最新动态
-002. YAMAP - 文章
-003. National Museum Of China - 资讯要闻
-004. National Museum Of China - 资讯专题
-005. 飞客茶馆 - 信用卡
-006. 飞客茶馆 - 优惠信息
-007. National Geographic - 分类
-008. National Geographic - Latest Stories
-009. 走进日本 - 政治外交
+002. National Museum Of China - 资讯要闻
+003. National Museum Of China - 资讯专题
+004. 飞客茶馆 - 信用卡
+005. 飞客茶馆 - 优惠信息
+006. National Geographic - 分类
+007. National Geographic - Latest Stories
+008. 走进日本 - 政治外交
+009. YAMAP - 文章
 
 
 📁 Category: Sport (sport.opml) - Count: 1
